@@ -184,3 +184,4 @@ reference.push(["CryptoKey.type","https://developer.mozilla.org/docs/Web/API/Cry
 reference.push(["CryptoKey.usages","https://developer.mozilla.org/docs/Web/API/CryptoKey/usages","37","34","10"])
 reference.push(["FederatedCredential","https://developer.mozilla.org/docs/Web/API/FederatedCredential","51","no","no"])
 reference.push(["FederatedCredential.FederatedCredential","https://developer.mozilla.org/docs/Web/API/FederatedCredential/FederatedCredential","51","no","no"])
+reference.push(["FederatedCredential.protocol","https://developer.mozilla.org/docs/Web/API/FederatedCredential/protocol","51","no","no"])
