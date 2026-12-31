@@ -53,7 +53,7 @@ export const tools = [
   [
     "Timestamp",
     "clock-3",
-    "Convert Unix seconds to UTC or an ISO date to Unix seconds.",
+    "Convert Unix seconds to UTC, or an ISO date with a timezone to Unix seconds.",
     "1735689600",
     "To UTC",
     "To Unix",
@@ -83,6 +83,12 @@ export async function transform(i, text, mode, safe) {
         "\n",
       );
     case 6: {
+      if (mode && !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2})$/i.test(text)) {
+        throw Error("Enter an ISO timestamp with Z or an explicit UTC offset.");
+      }
+      if (!mode && !/^[+-]?\d+(?:\.\d{1,3})?$/.test(text)) {
+        throw Error("Enter Unix seconds as a decimal number.");
+      }
       const date = mode ? Date.parse(text) : Number(text) * 1000;
       if (!Number.isFinite(date)) throw Error("Invalid timestamp");
       return mode
