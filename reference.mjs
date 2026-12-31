@@ -424,7 +424,7 @@ reference.push(["PushEvent","https://developer.mozilla.org/docs/Web/API/PushEven
 reference.push(["PushEvent.PushEvent","https://developer.mozilla.org/docs/Web/API/PushEvent/PushEvent","42","44","16","42","48","16.4"])
 reference.push(["PushEvent.data","https://developer.mozilla.org/docs/Web/API/PushEvent/data","50","44","16","50","48","16.4"])
 reference.push(["PushManager","https://developer.mozilla.org/docs/Web/API/PushManager","42","44","16","42","48","16.4"])
-reference.push(["PushManager.getSubscription","https://developer.mozilla.org/docs/Web/API/PushManager/getSubscription","42","44","16"])
+reference.push(["PushManager.getSubscription","https://developer.mozilla.org/docs/Web/API/PushManager/getSubscription","42","44","16","42","48","16.4"])
 reference.push(["PushManager.permissionState","https://developer.mozilla.org/docs/Web/API/PushManager/permissionState","44","44","16"])
 reference.push(["PushManager.subscribe","https://developer.mozilla.org/docs/Web/API/PushManager/subscribe","42","44","16"])
 reference.push(["PushManager.supportedContentEncodings_static","https://developer.mozilla.org/docs/Web/API/PushManager/supportedContentEncodings_static","60","134","16"])
