@@ -86,3 +86,4 @@ reference.push(["Sec-CH-UA-Model","https://developer.mozilla.org/docs/Web/HTTP/R
 reference.push(["Sec-CH-UA-Platform","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Platform","89","no","no"])
 reference.push(["Sec-CH-UA-Platform-Version","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Platform-Version","89","no","no"])
 reference.push(["Sec-CH-UA-WoW64","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-WoW64","100","no","no"])
+reference.push(["Sec-CH-Viewport-Height","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-Viewport-Height","105","no","no"])
