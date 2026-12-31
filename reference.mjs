@@ -210,7 +210,7 @@ reference.push(["PermissionStatus.change_event","https://developer.mozilla.org/d
 reference.push(["PermissionStatus.name","https://developer.mozilla.org/docs/Web/API/PermissionStatus/name","97","93","16","97","93","16"])
 reference.push(["PermissionStatus.state","https://developer.mozilla.org/docs/Web/API/PermissionStatus/state","44","46","16","44","46","16"])
 reference.push(["Permissions","https://developer.mozilla.org/docs/Web/API/Permissions","43","46","16","43","46","16"])
-reference.push(["Permissions.query","https://developer.mozilla.org/docs/Web/API/Permissions/query","43","46","16"])
+reference.push(["Permissions.query","https://developer.mozilla.org/docs/Web/API/Permissions/query","43","46","16","43","46","16"])
 reference.push(["PublicKeyCredential","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential","67","60","13"])
 reference.push(["PublicKeyCredential.authenticatorAttachment","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/authenticatorAttachment","98","120","15.5"])
 reference.push(["PublicKeyCredential.getClientCapabilities_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/getClientCapabilities_static","133","135","17.4"])
