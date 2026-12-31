@@ -353,7 +353,7 @@ reference.push(["FetchEvent.handled","https://developer.mozilla.org/docs/Web/API
 reference.push(["FetchEvent.preloadResponse","https://developer.mozilla.org/docs/Web/API/FetchEvent/preloadResponse","59","99","15.4","59","99","15.4"])
 reference.push(["FetchEvent.request","https://developer.mozilla.org/docs/Web/API/FetchEvent/request","40","44","11.1","40","44","11.3"])
 reference.push(["FetchEvent.respondWith","https://developer.mozilla.org/docs/Web/API/FetchEvent/respondWith","42","44","11.1","42","44","11.3"])
-reference.push(["FetchEvent.resultingClientId","https://developer.mozilla.org/docs/Web/API/FetchEvent/resultingClientId","72","65","16"])
+reference.push(["FetchEvent.resultingClientId","https://developer.mozilla.org/docs/Web/API/FetchEvent/resultingClientId","72","65","16","72","65","16"])
 reference.push(["FetchLaterResult","https://developer.mozilla.org/docs/Web/API/FetchLaterResult","135","no","preview"])
 reference.push(["FetchLaterResult.activated","https://developer.mozilla.org/docs/Web/API/FetchLaterResult/activated","135","no","preview"])
 reference.push(["Headers","https://developer.mozilla.org/docs/Web/API/Headers","42","39","10.1"])
