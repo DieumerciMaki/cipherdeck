@@ -258,3 +258,4 @@ reference.push(["SecurityPolicyViolationEvent.sourceFile","https://developer.moz
 reference.push(["SecurityPolicyViolationEvent.statusCode","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/statusCode","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.violatedDirective","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/violatedDirective","41","63","10"])
 reference.push(["SubtleCrypto","https://developer.mozilla.org/docs/Web/API/SubtleCrypto","37","34","11"])
+reference.push(["SubtleCrypto.decrypt","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/decrypt","37","34","7"])
