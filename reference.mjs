@@ -483,3 +483,4 @@ reference.push(["CSS @container","https://developer.mozilla.org/docs/Web/CSS/Ref
 reference.push(["CSS @layer","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@layer","99","97","15.4","99","97","15.4"])
 reference.push(["CSS @scope","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@scope","118","146","26.4","118","146","26.4"])
 reference.push(["CSS @supports","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@supports","28","22","9","28","22","9"])
+reference.push(["CSS :has","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has","105","121","15.4","105","121","15.4"])
