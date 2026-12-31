@@ -85,3 +85,4 @@ reference.push(["Sec-CH-UA-Mobile","https://developer.mozilla.org/docs/Web/HTTP/
 reference.push(["Sec-CH-UA-Model","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Model","89","no","no"])
 reference.push(["Sec-CH-UA-Platform","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Platform","89","no","no"])
 reference.push(["Sec-CH-UA-Platform-Version","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Platform-Version","89","no","no"])
+reference.push(["Sec-CH-UA-WoW64","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-WoW64","100","no","no"])
