@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import icons from "../assets/icons.mjs";
 import { tools, transform } from "../tools.mjs";
 import { bytes } from "../codec.mjs";
-import { draw } from "../wave.mjs";
 import { reference } from "../reference.mjs";
 
 const groupNames = { 0: "Encoding", 3: "Security", 4: "Utilities" };
@@ -32,11 +31,9 @@ export default function Workspace() {
   const searchInput = useRef(null);
   const input = useRef(null);
   const output = useRef(null);
-  const canvas = useRef(null);
   const [name, glyph, description, example, ...labels] = tools[current];
   const modes = current === 0 ? labels.slice(0, 2) : labels;
   const { text, mode } = drafts[current];
-  const group = Object.entries(groupNames).filter(([i]) => Number(i) <= current).at(-1)[1];
   const outputValue = result?.draft === drafts[current] && result?.urlSafe === urlSafe ? result.value : "";
   const errorMessage = result?.draft === drafts[current] && result?.urlSafe === urlSafe ? result.error : "";
 
@@ -74,15 +71,11 @@ export default function Workspace() {
       }
       if (event.key === "Escape") setMenu(false);
     }
-    const target = canvas.current;
-    const observer = new ResizeObserver(() => draw(target));
-    observer.observe(target);
     onHash();
     window.addEventListener("hashchange", onHash);
     window.addEventListener("popstate", onHash);
     document.addEventListener("keydown", onKeyboard);
     return () => {
-      observer.disconnect();
       window.removeEventListener("hashchange", onHash);
       window.removeEventListener("popstate", onHash);
       document.removeEventListener("keydown", onKeyboard);
@@ -133,10 +126,10 @@ export default function Workspace() {
     <button id="shade" className={menu ? "drawer-open" : undefined} aria-label="Dismiss navigation" onClick={() => setMenu(false)} />
     <main>
       <header><button id="menu" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}><Icon name="menu" /></button>
-        <Icon name="square-terminal" />Tools<Icon name="chevron-right" /><span id="crumb">{name}</span><small><em />Local processing</small>
+        <Icon name="square-terminal" />Tools<Icon name="chevron-right" /><span id="crumb">{name}</span><small>Processed on this device</small>
       </header>
       <article>
-        <section className="hero"><canvas ref={canvas} aria-hidden="true" /><div id="tag">{group}</div><h1>{name}</h1><p>{description}</p></section>
+        <section className="hero"><h1>{name}</h1><p>{description}</p></section>
         <div id="bar"><div id="modes">{modes.map((label, index) =>
           <button key={label} className={mode === index ? "active" : undefined} aria-pressed={mode === index}
             onClick={() => saveDraft({ mode: index })}>{label}</button>)}</div>
@@ -170,7 +163,7 @@ export default function Workspace() {
           </section>
         </div>
         <div className="actions"><button id="run" onClick={() => { saveDraft({}); output.current.focus(); output.current.select(); }}>{modes[mode]}<Icon name="arrow-right" /></button>
-          <button id="example" onClick={loadExample}>Load example</button><span><Icon name="lock-keyhole" />Your data stays in your browser</span>
+          <button id="example" onClick={loadExample}>Load example</button>
         </div>
       </article>
     </main>
