@@ -139,3 +139,4 @@ reference.push(["OPTIONS","https://developer.mozilla.org/docs/Web/HTTP/Reference
 reference.push(["POST","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/POST","1","1","1"])
 reference.push(["PUT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/PUT","1","1","1"])
 reference.push(["AuthenticatorAssertionResponse","https://developer.mozilla.org/docs/Web/API/AuthenticatorAssertionResponse","67","60","13"])
+reference.push(["AuthenticatorAssertionResponse.authenticatorData","https://developer.mozilla.org/docs/Web/API/AuthenticatorAssertionResponse/authenticatorData","67","60","13"])
