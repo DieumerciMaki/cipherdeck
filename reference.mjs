@@ -289,3 +289,4 @@ reference.push(["TrustedTypePolicyFactory.createPolicy","https://developer.mozil
 reference.push(["TrustedTypePolicyFactory.defaultPolicy","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/defaultPolicy","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.emptyHTML","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/emptyHTML","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.emptyScript","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/emptyScript","83","148","26"])
+reference.push(["TrustedTypePolicyFactory.getAttributeType","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/getAttributeType","83","148","26"])
