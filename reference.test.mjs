@@ -13,10 +13,10 @@ test("reference names are unique and include core security headers", () => {
   ])
     assert.ok(names.has(name), name);
 });
-test("every feature has an MDN URL and three desktop support labels", () => {
+test("every feature has an MDN URL and known desktop or mobile support labels", () => {
   for (const [name, url, ...versions] of reference) {
     assert.equal(new URL(url).origin, "https://developer.mozilla.org");
-    assert.equal(versions.length, 3, name);
+    assert.ok([3, 6].includes(versions.length), name);
     assert.ok(
       versions.every((s) => typeof s === "string" && s.length > 0),
       name,
