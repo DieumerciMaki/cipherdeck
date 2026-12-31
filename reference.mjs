@@ -17,3 +17,4 @@ reference.push(["Age","https://developer.mozilla.org/docs/Web/HTTP/Reference/Hea
 reference.push(["Alt-Svc","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Alt-Svc","52","38","17"])
 reference.push(["Authorization","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Authorization","1","1","1"])
 reference.push(["Available-Dictionary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Available-Dictionary","130","161","no"])
+reference.push(["Cache-Control","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Cache-Control","1","1","1"])
