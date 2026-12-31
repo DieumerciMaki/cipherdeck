@@ -268,3 +268,4 @@ reference.push(["SubtleCrypto.generateKey","https://developer.mozilla.org/docs/W
 reference.push(["SubtleCrypto.importKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/importKey","37","34","7"])
 reference.push(["SubtleCrypto.sign","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/sign","37","34","7"])
 reference.push(["SubtleCrypto.unwrapKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/unwrapKey","37","34","7"])
+reference.push(["SubtleCrypto.verify","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/verify","37","34","7"])
