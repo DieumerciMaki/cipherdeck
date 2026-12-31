@@ -43,3 +43,4 @@ reference.push(["ETag","https://developer.mozilla.org/docs/Web/HTTP/Reference/He
 reference.push(["Expires","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Expires","1","1","1"])
 reference.push(["From","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/From","1","1","1"])
 reference.push(["Host","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Host","1","1","1"])
+reference.push(["Idempotency-Key","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Idempotency-Key","no","check MDN","no"])
