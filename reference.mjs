@@ -349,3 +349,4 @@ reference.push(["ClipboardItem.types","https://developer.mozilla.org/docs/Web/AP
 reference.push(["FetchEvent","https://developer.mozilla.org/docs/Web/API/FetchEvent","40","44","11.1"])
 reference.push(["FetchEvent.FetchEvent","https://developer.mozilla.org/docs/Web/API/FetchEvent/FetchEvent","44","44","11.1"])
 reference.push(["FetchEvent.clientId","https://developer.mozilla.org/docs/Web/API/FetchEvent/clientId","49","45","11.1"])
+reference.push(["FetchEvent.handled","https://developer.mozilla.org/docs/Web/API/FetchEvent/handled","86","84","16"])
