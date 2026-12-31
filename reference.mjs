@@ -183,7 +183,7 @@ reference.push(["CryptoKey.extractable","https://developer.mozilla.org/docs/Web/
 reference.push(["CryptoKey.type","https://developer.mozilla.org/docs/Web/API/CryptoKey/type","37","34","10","37","34","9"])
 reference.push(["CryptoKey.usages","https://developer.mozilla.org/docs/Web/API/CryptoKey/usages","37","34","10","37","34","9"])
 reference.push(["FederatedCredential","https://developer.mozilla.org/docs/Web/API/FederatedCredential","51","no","no","51","no","no"])
-reference.push(["FederatedCredential.FederatedCredential","https://developer.mozilla.org/docs/Web/API/FederatedCredential/FederatedCredential","51","no","no"])
+reference.push(["FederatedCredential.FederatedCredential","https://developer.mozilla.org/docs/Web/API/FederatedCredential/FederatedCredential","51","no","no","51","no","no"])
 reference.push(["FederatedCredential.protocol","https://developer.mozilla.org/docs/Web/API/FederatedCredential/protocol","51","no","no"])
 reference.push(["FederatedCredential.provider","https://developer.mozilla.org/docs/Web/API/FederatedCredential/provider","51","no","no"])
 reference.push(["IdentityCredential","https://developer.mozilla.org/docs/Web/API/IdentityCredential","108","no","no"])
