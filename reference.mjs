@@ -422,3 +422,4 @@ reference.push(["NotificationEvent.action","https://developer.mozilla.org/docs/W
 reference.push(["NotificationEvent.notification","https://developer.mozilla.org/docs/Web/API/NotificationEvent/notification","42","44","no"])
 reference.push(["PushEvent","https://developer.mozilla.org/docs/Web/API/PushEvent","42","44","16"])
 reference.push(["PushEvent.PushEvent","https://developer.mozilla.org/docs/Web/API/PushEvent/PushEvent","42","44","16"])
+reference.push(["PushEvent.data","https://developer.mozilla.org/docs/Web/API/PushEvent/data","50","44","16"])
