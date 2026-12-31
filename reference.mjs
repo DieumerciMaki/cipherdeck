@@ -450,7 +450,7 @@ reference.push(["Request.arrayBuffer","https://developer.mozilla.org/docs/Web/AP
 reference.push(["Request.blob","https://developer.mozilla.org/docs/Web/API/Request/blob","42","39","10.1","42","39","10.3"])
 reference.push(["Request.body","https://developer.mozilla.org/docs/Web/API/Request/body","105","162","11.1","105","162","11.3"])
 reference.push(["Request.bodyUsed","https://developer.mozilla.org/docs/Web/API/Request/bodyUsed","42","39","10.1","42","39","10.3"])
-reference.push(["Request.bytes","https://developer.mozilla.org/docs/Web/API/Request/bytes","132","128","18"])
+reference.push(["Request.bytes","https://developer.mozilla.org/docs/Web/API/Request/bytes","132","128","18","132","128","18"])
 reference.push(["Request.cache","https://developer.mozilla.org/docs/Web/API/Request/cache","64","48","10.1"])
 reference.push(["Request.clone","https://developer.mozilla.org/docs/Web/API/Request/clone","40","39","10.1"])
 reference.push(["Request.credentials","https://developer.mozilla.org/docs/Web/API/Request/credentials","40","39","10.1"])
