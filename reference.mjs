@@ -391,7 +391,7 @@ reference.push(["MessagePort.message_event","https://developer.mozilla.org/docs/
 reference.push(["MessagePort.messageerror_event","https://developer.mozilla.org/docs/Web/API/MessagePort/messageerror_event","60","57","16.4","60","57","16.4"])
 reference.push(["MessagePort.postMessage","https://developer.mozilla.org/docs/Web/API/MessagePort/postMessage","2","41","5","18","41","4.2"])
 reference.push(["MessagePort.start","https://developer.mozilla.org/docs/Web/API/MessagePort/start","2","41","5","18","41","4.2"])
-reference.push(["Notification","https://developer.mozilla.org/docs/Web/API/Notification","20","22","7"])
+reference.push(["Notification","https://developer.mozilla.org/docs/Web/API/Notification","20","22","7","42 (partial)","22","16.4 (partial)"])
 reference.push(["Notification.Notification","https://developer.mozilla.org/docs/Web/API/Notification/Notification","20","22","7"])
 reference.push(["Notification.actions","https://developer.mozilla.org/docs/Web/API/Notification/actions","53","152","no"])
 reference.push(["Notification.badge","https://developer.mozilla.org/docs/Web/API/Notification/badge","53","no","no"])
