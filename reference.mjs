@@ -186,7 +186,7 @@ reference.push(["FederatedCredential","https://developer.mozilla.org/docs/Web/AP
 reference.push(["FederatedCredential.FederatedCredential","https://developer.mozilla.org/docs/Web/API/FederatedCredential/FederatedCredential","51","no","no","51","no","no"])
 reference.push(["FederatedCredential.protocol","https://developer.mozilla.org/docs/Web/API/FederatedCredential/protocol","51","no","no","51","no","no"])
 reference.push(["FederatedCredential.provider","https://developer.mozilla.org/docs/Web/API/FederatedCredential/provider","51","no","no","51","no","no"])
-reference.push(["IdentityCredential","https://developer.mozilla.org/docs/Web/API/IdentityCredential","108","no","no"])
+reference.push(["IdentityCredential","https://developer.mozilla.org/docs/Web/API/IdentityCredential","108","no","no","108","no","no"])
 reference.push(["IdentityCredential.configURL","https://developer.mozilla.org/docs/Web/API/IdentityCredential/configURL","136","no","no"])
 reference.push(["IdentityCredential.disconnect_static","https://developer.mozilla.org/docs/Web/API/IdentityCredential/disconnect_static","122","no","no"])
 reference.push(["IdentityCredential.isAutoSelected","https://developer.mozilla.org/docs/Web/API/IdentityCredential/isAutoSelected","120","no","no"])
