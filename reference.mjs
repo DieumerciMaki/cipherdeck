@@ -322,7 +322,7 @@ reference.push(["Cache.match","https://developer.mozilla.org/docs/Web/API/Cache/
 reference.push(["Cache.matchAll","https://developer.mozilla.org/docs/Web/API/Cache/matchAll","47","41","11.1","47","41","11.3"])
 reference.push(["Cache.put","https://developer.mozilla.org/docs/Web/API/Cache/put","43","41","11.1","43","41","11.3"])
 reference.push(["CacheStorage","https://developer.mozilla.org/docs/Web/API/CacheStorage","43","41","11.1","43","41","11.3"])
-reference.push(["CacheStorage.delete","https://developer.mozilla.org/docs/Web/API/CacheStorage/delete","40","41","11.1"])
+reference.push(["CacheStorage.delete","https://developer.mozilla.org/docs/Web/API/CacheStorage/delete","40","41","11.1","40","41","11.3"])
 reference.push(["CacheStorage.has","https://developer.mozilla.org/docs/Web/API/CacheStorage/has","40","41","11.1"])
 reference.push(["CacheStorage.keys","https://developer.mozilla.org/docs/Web/API/CacheStorage/keys","40","41","11.1"])
 reference.push(["CacheStorage.match","https://developer.mozilla.org/docs/Web/API/CacheStorage/match","54","41","11.1"])
