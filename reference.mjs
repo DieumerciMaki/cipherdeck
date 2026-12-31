@@ -409,7 +409,7 @@ reference.push(["Notification.maxActions_static","https://developer.mozilla.org/
 reference.push(["Notification.navigate","https://developer.mozilla.org/docs/Web/API/Notification/navigate","no","158","18.5","no","158","18.5"])
 reference.push(["Notification.permission_static","https://developer.mozilla.org/docs/Web/API/Notification/permission_static","32","22","7","42","22","16.4 (partial)"])
 reference.push(["Notification.renotify","https://developer.mozilla.org/docs/Web/API/Notification/renotify","50","no","no","50","no","no"])
-reference.push(["Notification.requestPermission_static","https://developer.mozilla.org/docs/Web/API/Notification/requestPermission_static","20","22","15"])
+reference.push(["Notification.requestPermission_static","https://developer.mozilla.org/docs/Web/API/Notification/requestPermission_static","20","22","15","42","22","16.4 (partial)"])
 reference.push(["Notification.requireInteraction","https://developer.mozilla.org/docs/Web/API/Notification/requireInteraction","47","117 (partial)","no"])
 reference.push(["Notification.show_event","https://developer.mozilla.org/docs/Web/API/Notification/show_event","20","22","7"])
 reference.push(["Notification.silent","https://developer.mozilla.org/docs/Web/API/Notification/silent","43","132","16.6"])
