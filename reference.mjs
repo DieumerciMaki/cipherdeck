@@ -60,7 +60,7 @@ reference.push(["No-Vary-Search","https://developer.mozilla.org/docs/Web/HTTP/Re
 reference.push(["Origin","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Origin","1","70","1","18","79","1"])
 reference.push(["Origin-Agent-Cluster","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Origin-Agent-Cluster","90","138","27.3","90","138","27.3"])
 reference.push(["Permissions-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy","85","no","no","85","no","no"])
-reference.push(["Permissions-Policy-Report-Only","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy-Report-Only","120","no","no"])
+reference.push(["Permissions-Policy-Report-Only","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy-Report-Only","120","no","no","120","no","no"])
 reference.push(["Priority","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Priority","124","128","no"])
 reference.push(["Proxy-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Proxy-Authenticate","1","1","1"])
 reference.push(["RTT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/RTT","67","no","no"])
