@@ -102,7 +102,7 @@ reference.push(["Sec-Purpose","https://developer.mozilla.org/docs/Web/HTTP/Refer
 reference.push(["Sec-Redemption-Record","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Redemption-Record","117","no","no","117","no","no"])
 reference.push(["Sec-Speculation-Tags","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Speculation-Tags","136","no","27.3","136","no","27.3"])
 reference.push(["Sec-WebSocket-Accept","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-WebSocket-Accept","16","11","6","18","14","6"])
-reference.push(["Sec-WebSocket-Extensions","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-WebSocket-Extensions","16","11","6"])
+reference.push(["Sec-WebSocket-Extensions","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-WebSocket-Extensions","16","11","6","18","14","6"])
 reference.push(["Sec-WebSocket-Key","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-WebSocket-Key","16","11","6"])
 reference.push(["Sec-WebSocket-Protocol","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-WebSocket-Protocol","16","11","6"])
 reference.push(["Sec-WebSocket-Version","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-WebSocket-Version","16","11","6"])
