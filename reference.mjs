@@ -79,3 +79,4 @@ reference.push(["Sec-CH-Prefers-Reduced-Transparency","https://developer.mozilla
 reference.push(["Sec-CH-UA","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA","89","no","no"])
 reference.push(["Sec-CH-UA-Arch","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Arch","89","no","no"])
 reference.push(["Sec-CH-UA-Bitness","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Bitness","93","no","no"])
+reference.push(["Sec-CH-UA-Form-Factors","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Form-Factors","124","no","no"])
