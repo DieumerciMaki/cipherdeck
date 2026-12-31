@@ -108,3 +108,4 @@ reference.push(["Sec-WebSocket-Protocol","https://developer.mozilla.org/docs/Web
 reference.push(["Sec-WebSocket-Version","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-WebSocket-Version","16","11","6"])
 reference.push(["Server","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Server","1","1","1"])
 reference.push(["Server-Timing","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Server-Timing","65","61","16.4"])
+reference.push(["Service-Worker","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Service-Worker","38","44","11.1"])
