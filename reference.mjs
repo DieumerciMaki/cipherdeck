@@ -481,3 +481,4 @@ reference.push(["Response.body","https://developer.mozilla.org/docs/Web/API/Resp
 reference.push(["Response.bodyUsed","https://developer.mozilla.org/docs/Web/API/Response/bodyUsed","42","39","10.1","42","39","10.3"])
 reference.push(["CSS @container","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@container","105","110","16","105","110","16"])
 reference.push(["CSS @layer","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@layer","99","97","15.4","99","97","15.4"])
+reference.push(["CSS @scope","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@scope","118","146","26.4","118","146","26.4"])
