@@ -332,7 +332,7 @@ reference.push(["Clipboard.clipboardchange_event","https://developer.mozilla.org
 reference.push(["Clipboard.read","https://developer.mozilla.org/docs/Web/API/Clipboard/read","76","127","13.1","76","127","13.4"])
 reference.push(["Clipboard.readText","https://developer.mozilla.org/docs/Web/API/Clipboard/readText","66","125","13.1","66","125","13.4"])
 reference.push(["Clipboard.write","https://developer.mozilla.org/docs/Web/API/Clipboard/write","76","127","13.1","76","127","13.4"])
-reference.push(["Clipboard.writeText","https://developer.mozilla.org/docs/Web/API/Clipboard/writeText","66","63","13.1"])
+reference.push(["Clipboard.writeText","https://developer.mozilla.org/docs/Web/API/Clipboard/writeText","66","63","13.1","66","63","13.4"])
 reference.push(["ClipboardChangeEvent","https://developer.mozilla.org/docs/Web/API/ClipboardChangeEvent","144","no","no"])
 reference.push(["ClipboardChangeEvent.ClipboardChangeEvent","https://developer.mozilla.org/docs/Web/API/ClipboardChangeEvent/ClipboardChangeEvent","144","no","no"])
 reference.push(["ClipboardChangeEvent.changeId","https://developer.mozilla.org/docs/Web/API/ClipboardChangeEvent/changeId","144","no","no"])
