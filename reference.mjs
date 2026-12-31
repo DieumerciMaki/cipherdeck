@@ -144,3 +144,4 @@ reference.push(["AuthenticatorAssertionResponse.signature","https://developer.mo
 reference.push(["AuthenticatorAssertionResponse.userHandle","https://developer.mozilla.org/docs/Web/API/AuthenticatorAssertionResponse/userHandle","67","60","13"])
 reference.push(["AuthenticatorAttestationResponse","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse","67","60","13"])
 reference.push(["AuthenticatorAttestationResponse.attestationObject","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/attestationObject","67","60","13"])
+reference.push(["AuthenticatorAttestationResponse.getAuthenticatorData","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getAuthenticatorData","85","119","16"])
