@@ -178,3 +178,4 @@ reference.push(["Crypto.getRandomValues","https://developer.mozilla.org/docs/Web
 reference.push(["Crypto.randomUUID","https://developer.mozilla.org/docs/Web/API/Crypto/randomUUID","92","95","15.4"])
 reference.push(["Crypto.subtle","https://developer.mozilla.org/docs/Web/API/Crypto/subtle","37","34","11"])
 reference.push(["CryptoKey","https://developer.mozilla.org/docs/Web/API/CryptoKey","37","34","10"])
+reference.push(["CryptoKey.algorithm","https://developer.mozilla.org/docs/Web/API/CryptoKey/algorithm","37","34","10"])
