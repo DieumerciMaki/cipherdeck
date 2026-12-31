@@ -368,3 +368,4 @@ reference.push(["Headers.has","https://developer.mozilla.org/docs/Web/API/Header
 reference.push(["Headers.keys","https://developer.mozilla.org/docs/Web/API/Headers/keys","42","44","10.1"])
 reference.push(["Headers.set","https://developer.mozilla.org/docs/Web/API/Headers/set","42","39","10.1"])
 reference.push(["Headers.values","https://developer.mozilla.org/docs/Web/API/Headers/values","42","44","10.1"])
+reference.push(["Lock","https://developer.mozilla.org/docs/Web/API/Lock","69","96","15.4"])
