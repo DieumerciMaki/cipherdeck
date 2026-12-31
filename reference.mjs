@@ -403,3 +403,4 @@ reference.push(["Notification.data","https://developer.mozilla.org/docs/Web/API/
 reference.push(["Notification.dir","https://developer.mozilla.org/docs/Web/API/Notification/dir","20","26","7"])
 reference.push(["Notification.error_event","https://developer.mozilla.org/docs/Web/API/Notification/error_event","20","22","7"])
 reference.push(["Notification.icon","https://developer.mozilla.org/docs/Web/API/Notification/icon","33","26","no"])
+reference.push(["Notification.image","https://developer.mozilla.org/docs/Web/API/Notification/image","56","no","no"])
