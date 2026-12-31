@@ -180,3 +180,4 @@ reference.push(["Crypto.subtle","https://developer.mozilla.org/docs/Web/API/Cryp
 reference.push(["CryptoKey","https://developer.mozilla.org/docs/Web/API/CryptoKey","37","34","10"])
 reference.push(["CryptoKey.algorithm","https://developer.mozilla.org/docs/Web/API/CryptoKey/algorithm","37","34","10"])
 reference.push(["CryptoKey.extractable","https://developer.mozilla.org/docs/Web/API/CryptoKey/extractable","37","34","10"])
+reference.push(["CryptoKey.type","https://developer.mozilla.org/docs/Web/API/CryptoKey/type","37","34","10"])
