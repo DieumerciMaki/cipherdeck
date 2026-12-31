@@ -448,3 +448,4 @@ reference.push(["Request","https://developer.mozilla.org/docs/Web/API/Request","
 reference.push(["Request.Request","https://developer.mozilla.org/docs/Web/API/Request/Request","40","39","10.1"])
 reference.push(["Request.arrayBuffer","https://developer.mozilla.org/docs/Web/API/Request/arrayBuffer","42","39","10.1"])
 reference.push(["Request.blob","https://developer.mozilla.org/docs/Web/API/Request/blob","42","39","10.1"])
+reference.push(["Request.body","https://developer.mozilla.org/docs/Web/API/Request/body","105","162","11.1"])
