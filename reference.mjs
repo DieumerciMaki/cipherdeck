@@ -436,3 +436,4 @@ reference.push(["PushMessageData.json","https://developer.mozilla.org/docs/Web/A
 reference.push(["PushMessageData.text","https://developer.mozilla.org/docs/Web/API/PushMessageData/text","50","44","16"])
 reference.push(["PushSubscription","https://developer.mozilla.org/docs/Web/API/PushSubscription","42","44","16"])
 reference.push(["PushSubscription.endpoint","https://developer.mozilla.org/docs/Web/API/PushSubscription/endpoint","42","44","16"])
+reference.push(["PushSubscription.expirationTime","https://developer.mozilla.org/docs/Web/API/PushSubscription/expirationTime","60","96","16"])
