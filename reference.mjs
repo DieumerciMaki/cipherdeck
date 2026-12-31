@@ -373,3 +373,4 @@ reference.push(["Lock.mode","https://developer.mozilla.org/docs/Web/API/Lock/mod
 reference.push(["Lock.name","https://developer.mozilla.org/docs/Web/API/Lock/name","69","96","15.4"])
 reference.push(["LockManager","https://developer.mozilla.org/docs/Web/API/LockManager","69","96","15.4"])
 reference.push(["LockManager.query","https://developer.mozilla.org/docs/Web/API/LockManager/query","69","96","15.4"])
+reference.push(["LockManager.request","https://developer.mozilla.org/docs/Web/API/LockManager/request","69","96","15.4"])
