@@ -425,3 +425,4 @@ reference.push(["PushEvent.PushEvent","https://developer.mozilla.org/docs/Web/AP
 reference.push(["PushEvent.data","https://developer.mozilla.org/docs/Web/API/PushEvent/data","50","44","16"])
 reference.push(["PushManager","https://developer.mozilla.org/docs/Web/API/PushManager","42","44","16"])
 reference.push(["PushManager.getSubscription","https://developer.mozilla.org/docs/Web/API/PushManager/getSubscription","42","44","16"])
+reference.push(["PushManager.permissionState","https://developer.mozilla.org/docs/Web/API/PushManager/permissionState","44","44","16"])
