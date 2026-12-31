@@ -290,7 +290,7 @@ reference.push(["TrustedTypePolicyFactory.defaultPolicy","https://developer.mozi
 reference.push(["TrustedTypePolicyFactory.emptyHTML","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/emptyHTML","83","148","26","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.emptyScript","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/emptyScript","83","148","26","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.getAttributeType","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/getAttributeType","83","148","26","83","148","26"])
-reference.push(["TrustedTypePolicyFactory.getPropertyType","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/getPropertyType","83","148","26"])
+reference.push(["TrustedTypePolicyFactory.getPropertyType","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/getPropertyType","83","148","26","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.isHTML","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isHTML","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.isScript","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isScript","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.isScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isScriptURL","83","148","26"])
