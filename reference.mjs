@@ -330,3 +330,4 @@ reference.push(["CacheStorage.open","https://developer.mozilla.org/docs/Web/API/
 reference.push(["Clipboard","https://developer.mozilla.org/docs/Web/API/Clipboard","66","63","13.1"])
 reference.push(["Clipboard.clipboardchange_event","https://developer.mozilla.org/docs/Web/API/Clipboard/clipboardchange_event","144","no","no"])
 reference.push(["Clipboard.read","https://developer.mozilla.org/docs/Web/API/Clipboard/read","76","127","13.1"])
+reference.push(["Clipboard.readText","https://developer.mozilla.org/docs/Web/API/Clipboard/readText","66","125","13.1"])
