@@ -40,3 +40,4 @@ reference.push(["Dictionary-ID","https://developer.mozilla.org/docs/Web/HTTP/Ref
 reference.push(["Downlink","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Downlink","67","no","no"])
 reference.push(["ECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/ECT","67","no","no"])
 reference.push(["ETag","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/ETag","1","1","1"])
+reference.push(["Expires","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Expires","1","1","1"])
