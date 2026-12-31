@@ -338,7 +338,7 @@ reference.push(["ClipboardChangeEvent.ClipboardChangeEvent","https://developer.m
 reference.push(["ClipboardChangeEvent.changeId","https://developer.mozilla.org/docs/Web/API/ClipboardChangeEvent/changeId","144","no","no","144","no","no"])
 reference.push(["ClipboardChangeEvent.types","https://developer.mozilla.org/docs/Web/API/ClipboardChangeEvent/types","144","no","no","144","no","no"])
 reference.push(["ClipboardEvent","https://developer.mozilla.org/docs/Web/API/ClipboardEvent","41","22","10.1","41","22","10.3"])
-reference.push(["ClipboardEvent.ClipboardEvent","https://developer.mozilla.org/docs/Web/API/ClipboardEvent/ClipboardEvent","58","22","10.1"])
+reference.push(["ClipboardEvent.ClipboardEvent","https://developer.mozilla.org/docs/Web/API/ClipboardEvent/ClipboardEvent","58","22","10.1","58","22","10.3"])
 reference.push(["ClipboardEvent.clipboardData","https://developer.mozilla.org/docs/Web/API/ClipboardEvent/clipboardData","41","22","10.1"])
 reference.push(["ClipboardItem","https://developer.mozilla.org/docs/Web/API/ClipboardItem","76","127","13.1"])
 reference.push(["ClipboardItem.ClipboardItem","https://developer.mozilla.org/docs/Web/API/ClipboardItem/ClipboardItem","133","127","13.1"])
