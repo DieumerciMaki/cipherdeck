@@ -366,3 +366,4 @@ reference.push(["Headers.get","https://developer.mozilla.org/docs/Web/API/Header
 reference.push(["Headers.getSetCookie","https://developer.mozilla.org/docs/Web/API/Headers/getSetCookie","113","112","17"])
 reference.push(["Headers.has","https://developer.mozilla.org/docs/Web/API/Headers/has","42","39","10.1"])
 reference.push(["Headers.keys","https://developer.mozilla.org/docs/Web/API/Headers/keys","42","44","10.1"])
+reference.push(["Headers.set","https://developer.mozilla.org/docs/Web/API/Headers/set","42","39","10.1"])
