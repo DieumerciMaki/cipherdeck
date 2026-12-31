@@ -439,7 +439,7 @@ reference.push(["PushSubscription.endpoint","https://developer.mozilla.org/docs/
 reference.push(["PushSubscription.expirationTime","https://developer.mozilla.org/docs/Web/API/PushSubscription/expirationTime","60","96","16","60","96","16.4"])
 reference.push(["PushSubscription.getKey","https://developer.mozilla.org/docs/Web/API/PushSubscription/getKey","42","44","16","42","48","16.4"])
 reference.push(["PushSubscription.options","https://developer.mozilla.org/docs/Web/API/PushSubscription/options","54","44","16","54","48","16.4"])
-reference.push(["PushSubscription.toJSON","https://developer.mozilla.org/docs/Web/API/PushSubscription/toJSON","42","44","16"])
+reference.push(["PushSubscription.toJSON","https://developer.mozilla.org/docs/Web/API/PushSubscription/toJSON","42","44","16","50","48","16.4"])
 reference.push(["PushSubscription.unsubscribe","https://developer.mozilla.org/docs/Web/API/PushSubscription/unsubscribe","42","44","16"])
 reference.push(["PushSubscriptionOptions","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions","54","44","16"])
 reference.push(["PushSubscriptionOptions.applicationServerKey","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions/applicationServerKey","54","44","16"])
