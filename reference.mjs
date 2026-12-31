@@ -242,3 +242,4 @@ reference.push(["Sanitizer.removeProcessingInstruction","https://developer.mozil
 reference.push(["Sanitizer.removeUnsafe","https://developer.mozilla.org/docs/Web/API/Sanitizer/removeUnsafe","146","148","no"])
 reference.push(["Sanitizer.replaceElementWithChildren","https://developer.mozilla.org/docs/Web/API/Sanitizer/replaceElementWithChildren","146","148","no"])
 reference.push(["Sanitizer.setComments","https://developer.mozilla.org/docs/Web/API/Sanitizer/setComments","146","148","no"])
+reference.push(["Sanitizer.setDataAttributes","https://developer.mozilla.org/docs/Web/API/Sanitizer/setDataAttributes","146","148","no"])
