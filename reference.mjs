@@ -111,7 +111,7 @@ reference.push(["Server-Timing","https://developer.mozilla.org/docs/Web/HTTP/Ref
 reference.push(["Service-Worker","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Service-Worker","38","44","11.1","38","44","11.3"])
 reference.push(["Service-Worker-Allowed","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Service-Worker-Allowed","42","40","11.1","42","40","11.3"])
 reference.push(["Service-Worker-Navigation-Preload","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Service-Worker-Navigation-Preload","59","preview","15.4","59","no","15.4"])
-reference.push(["Set-Cookie","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Set-Cookie","1","1","1"])
+reference.push(["Set-Cookie","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Set-Cookie","1","1","1","18","4","1"])
 reference.push(["Set-Login","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Set-Login","120","138","no"])
 reference.push(["SourceMap","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/SourceMap","18","55","7"])
 reference.push(["Speculation-Rules","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Speculation-Rules","121","preview","27.3"])
