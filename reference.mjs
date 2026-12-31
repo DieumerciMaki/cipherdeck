@@ -261,3 +261,4 @@ reference.push(["SubtleCrypto","https://developer.mozilla.org/docs/Web/API/Subtl
 reference.push(["SubtleCrypto.decrypt","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/decrypt","37","34","7"])
 reference.push(["SubtleCrypto.deriveBits","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/deriveBits","41","34","11"])
 reference.push(["SubtleCrypto.deriveKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/deriveKey","41","34","11"])
+reference.push(["SubtleCrypto.digest","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/digest","41","34","7"])
