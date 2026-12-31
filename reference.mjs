@@ -479,3 +479,4 @@ reference.push(["Response.arrayBuffer","https://developer.mozilla.org/docs/Web/A
 reference.push(["Response.blob","https://developer.mozilla.org/docs/Web/API/Response/blob","42","39","10.1","42","39","10.3"])
 reference.push(["Response.body","https://developer.mozilla.org/docs/Web/API/Response/body","43","65","10.1","43","65","10.3"])
 reference.push(["Response.bodyUsed","https://developer.mozilla.org/docs/Web/API/Response/bodyUsed","42","39","10.1","42","39","10.3"])
+reference.push(["CSS @container","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@container","105","110","16","105","110","16"])
