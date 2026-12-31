@@ -411,3 +411,4 @@ reference.push(["Notification.permission_static","https://developer.mozilla.org/
 reference.push(["Notification.renotify","https://developer.mozilla.org/docs/Web/API/Notification/renotify","50","no","no"])
 reference.push(["Notification.requestPermission_static","https://developer.mozilla.org/docs/Web/API/Notification/requestPermission_static","20","22","15"])
 reference.push(["Notification.requireInteraction","https://developer.mozilla.org/docs/Web/API/Notification/requireInteraction","47","117 (partial)","no"])
+reference.push(["Notification.show_event","https://developer.mozilla.org/docs/Web/API/Notification/show_event","20","22","7"])
