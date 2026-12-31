@@ -484,3 +484,4 @@ reference.push(["CSS @layer","https://developer.mozilla.org/docs/Web/CSS/Referen
 reference.push(["CSS @scope","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@scope","118","146","26.4","118","146","26.4"])
 reference.push(["CSS @supports","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@supports","28","22","9","28","22","9"])
 reference.push(["CSS :has","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has","105","121","15.4","105","121","15.4"])
+reference.push(["CSS :focus-visible","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus-visible","86","85","15.4","86","85","15.4"])
