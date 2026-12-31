@@ -208,3 +208,4 @@ reference.push(["PasswordCredential.password","https://developer.mozilla.org/doc
 reference.push(["PermissionStatus","https://developer.mozilla.org/docs/Web/API/PermissionStatus","43","46","16"])
 reference.push(["PermissionStatus.change_event","https://developer.mozilla.org/docs/Web/API/PermissionStatus/change_event","43","46","16.4 (partial)"])
 reference.push(["PermissionStatus.name","https://developer.mozilla.org/docs/Web/API/PermissionStatus/name","97","93","16"])
+reference.push(["PermissionStatus.state","https://developer.mozilla.org/docs/Web/API/PermissionStatus/state","44","46","16"])
