@@ -457,3 +457,4 @@ reference.push(["Request.credentials","https://developer.mozilla.org/docs/Web/AP
 reference.push(["Request.destination","https://developer.mozilla.org/docs/Web/API/Request/destination","65","61","10.1"])
 reference.push(["Request.duplex","https://developer.mozilla.org/docs/Web/API/Request/duplex","131","162","27.3"])
 reference.push(["Request.formData","https://developer.mozilla.org/docs/Web/API/Request/formData","60 (partial)","39","14.1"])
+reference.push(["Request.headers","https://developer.mozilla.org/docs/Web/API/Request/headers","40","39","10.1"])
