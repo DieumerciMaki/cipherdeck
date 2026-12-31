@@ -50,3 +50,4 @@ reference.push(["If-None-Match","https://developer.mozilla.org/docs/Web/HTTP/Ref
 reference.push(["If-Range","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/If-Range","1","1","1"])
 reference.push(["If-Unmodified-Since","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/If-Unmodified-Since","1","1","1"])
 reference.push(["Integrity-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Integrity-Policy","138","149","26"])
+reference.push(["Integrity-Policy-Report-Only","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Integrity-Policy-Report-Only","138","149","26"])
