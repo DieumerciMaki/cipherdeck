@@ -21,3 +21,4 @@ reference.push(["Cache-Control","https://developer.mozilla.org/docs/Web/HTTP/Ref
 reference.push(["Clear-Site-Data","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data","61","63","17"])
 reference.push(["Connection","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Connection","1","1","1"])
 reference.push(["Content-Disposition","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Disposition","1","1","1"])
+reference.push(["Content-Encoding","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Encoding","1","1","1"])
