@@ -467,3 +467,4 @@ reference.push(["Request.method","https://developer.mozilla.org/docs/Web/API/Req
 reference.push(["Request.mode","https://developer.mozilla.org/docs/Web/API/Request/mode","40","39","10.1"])
 reference.push(["Request.redirect","https://developer.mozilla.org/docs/Web/API/Request/redirect","46","43","10.1"])
 reference.push(["Request.referrer","https://developer.mozilla.org/docs/Web/API/Request/referrer","40","39","10.1"])
+reference.push(["Request.referrerPolicy","https://developer.mozilla.org/docs/Web/API/Request/referrerPolicy","52","47","10.1"])
