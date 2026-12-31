@@ -355,3 +355,4 @@ reference.push(["FetchEvent.request","https://developer.mozilla.org/docs/Web/API
 reference.push(["FetchEvent.respondWith","https://developer.mozilla.org/docs/Web/API/FetchEvent/respondWith","42","44","11.1"])
 reference.push(["FetchEvent.resultingClientId","https://developer.mozilla.org/docs/Web/API/FetchEvent/resultingClientId","72","65","16"])
 reference.push(["FetchLaterResult","https://developer.mozilla.org/docs/Web/API/FetchLaterResult","135","no","preview"])
+reference.push(["FetchLaterResult.activated","https://developer.mozilla.org/docs/Web/API/FetchLaterResult/activated","135","no","preview"])
