@@ -24,3 +24,4 @@ reference.push(["Content-Disposition","https://developer.mozilla.org/docs/Web/HT
 reference.push(["Content-Encoding","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Encoding","1","1","1"])
 reference.push(["Content-Language","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Language","1","1","1"])
 reference.push(["Content-Length","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Length","1","1","1"])
+reference.push(["Content-Location","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Location","1","1","1"])
