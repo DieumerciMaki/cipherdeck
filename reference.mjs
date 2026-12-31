@@ -452,3 +452,4 @@ reference.push(["Request.body","https://developer.mozilla.org/docs/Web/API/Reque
 reference.push(["Request.bodyUsed","https://developer.mozilla.org/docs/Web/API/Request/bodyUsed","42","39","10.1"])
 reference.push(["Request.bytes","https://developer.mozilla.org/docs/Web/API/Request/bytes","132","128","18"])
 reference.push(["Request.cache","https://developer.mozilla.org/docs/Web/API/Request/cache","64","48","10.1"])
+reference.push(["Request.clone","https://developer.mozilla.org/docs/Web/API/Request/clone","40","39","10.1"])
