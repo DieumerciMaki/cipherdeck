@@ -2,3 +2,4 @@ export const reference = []
 reference.push(["Accept","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Accept","1","1","1"])
 reference.push(["Accept-CH","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Accept-CH","46","no","no"])
 reference.push(["Accept-Encoding","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Accept-Encoding","1","1","1"])
+reference.push(["Accept-Language","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Accept-Language","1","1","1"])
