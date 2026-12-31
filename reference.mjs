@@ -196,3 +196,4 @@ reference.push(["IdentityCredentialError.IdentityCredentialError","https://devel
 reference.push(["IdentityCredentialError.error","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/error","144","no","no"])
 reference.push(["IdentityCredentialError.url","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/url","120","no","no"])
 reference.push(["IdentityProvider","https://developer.mozilla.org/docs/Web/API/IdentityProvider","116","no","no"])
+reference.push(["IdentityProvider.close_static","https://developer.mozilla.org/docs/Web/API/IdentityProvider/close_static","120","no","no"])
