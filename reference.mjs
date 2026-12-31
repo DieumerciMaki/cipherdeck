@@ -174,3 +174,4 @@ reference.push(["CredentialsContainer.get","https://developer.mozilla.org/docs/W
 reference.push(["CredentialsContainer.preventSilentAccess","https://developer.mozilla.org/docs/Web/API/CredentialsContainer/preventSilentAccess","60","60","17"])
 reference.push(["CredentialsContainer.store","https://developer.mozilla.org/docs/Web/API/CredentialsContainer/store","51","60","13"])
 reference.push(["Crypto","https://developer.mozilla.org/docs/Web/API/Crypto","11","21","5"])
+reference.push(["Crypto.getRandomValues","https://developer.mozilla.org/docs/Web/API/Crypto/getRandomValues","11","21","5"])
