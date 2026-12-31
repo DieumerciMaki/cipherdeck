@@ -168,3 +168,4 @@ reference.push(["Credential","https://developer.mozilla.org/docs/Web/API/Credent
 reference.push(["Credential.id","https://developer.mozilla.org/docs/Web/API/Credential/id","51","60","13"])
 reference.push(["Credential.isConditionalMediationAvailable_static","https://developer.mozilla.org/docs/Web/API/Credential/isConditionalMediationAvailable_static","148","no","16"])
 reference.push(["Credential.type","https://developer.mozilla.org/docs/Web/API/Credential/type","51","60","13"])
+reference.push(["CredentialsContainer","https://developer.mozilla.org/docs/Web/API/CredentialsContainer","51","60","13"])
