@@ -310,3 +310,4 @@ reference.push(["BroadcastChannel","https://developer.mozilla.org/docs/Web/API/B
 reference.push(["BroadcastChannel.BroadcastChannel","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/BroadcastChannel","54","38","15.4"])
 reference.push(["BroadcastChannel.close","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/close","54","38","15.4"])
 reference.push(["BroadcastChannel.message_event","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/message_event","54","38","15.4"])
+reference.push(["BroadcastChannel.messageerror_event","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/messageerror_event","60","57","15.4"])
