@@ -401,3 +401,4 @@ reference.push(["Notification.close","https://developer.mozilla.org/docs/Web/API
 reference.push(["Notification.close_event","https://developer.mozilla.org/docs/Web/API/Notification/close_event","20","22","7"])
 reference.push(["Notification.data","https://developer.mozilla.org/docs/Web/API/Notification/data","44","34","16"])
 reference.push(["Notification.dir","https://developer.mozilla.org/docs/Web/API/Notification/dir","20","26","7"])
+reference.push(["Notification.error_event","https://developer.mozilla.org/docs/Web/API/Notification/error_event","20","22","7"])
