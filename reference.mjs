@@ -231,3 +231,4 @@ reference.push(["ReportingObserver.disconnect","https://developer.mozilla.org/do
 reference.push(["ReportingObserver.observe","https://developer.mozilla.org/docs/Web/API/ReportingObserver/observe","69","149","16.4"])
 reference.push(["ReportingObserver.takeRecords","https://developer.mozilla.org/docs/Web/API/ReportingObserver/takeRecords","69","149","16.4"])
 reference.push(["Sanitizer","https://developer.mozilla.org/docs/Web/API/Sanitizer","146","148","no"])
+reference.push(["Sanitizer.Sanitizer","https://developer.mozilla.org/docs/Web/API/Sanitizer/Sanitizer","146","148","no"])
