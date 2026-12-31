@@ -344,3 +344,4 @@ reference.push(["ClipboardItem","https://developer.mozilla.org/docs/Web/API/Clip
 reference.push(["ClipboardItem.ClipboardItem","https://developer.mozilla.org/docs/Web/API/ClipboardItem/ClipboardItem","133","127","13.1"])
 reference.push(["ClipboardItem.getType","https://developer.mozilla.org/docs/Web/API/ClipboardItem/getType","76","127","13.1"])
 reference.push(["ClipboardItem.presentationStyle","https://developer.mozilla.org/docs/Web/API/ClipboardItem/presentationStyle","no","127","13.1"])
+reference.push(["ClipboardItem.supports_static","https://developer.mozilla.org/docs/Web/API/ClipboardItem/supports_static","121","127","18.4"])
