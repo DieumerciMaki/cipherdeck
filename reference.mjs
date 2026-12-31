@@ -377,3 +377,4 @@ reference.push(["LockManager.request","https://developer.mozilla.org/docs/Web/AP
 reference.push(["MessageChannel","https://developer.mozilla.org/docs/Web/API/MessageChannel","2","41","5"])
 reference.push(["MessageChannel.MessageChannel","https://developer.mozilla.org/docs/Web/API/MessageChannel/MessageChannel","2","41","5"])
 reference.push(["MessageChannel.port1","https://developer.mozilla.org/docs/Web/API/MessageChannel/port1","2","41","5"])
+reference.push(["MessageChannel.port2","https://developer.mozilla.org/docs/Web/API/MessageChannel/port2","2","41","5"])
