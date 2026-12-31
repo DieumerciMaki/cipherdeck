@@ -255,3 +255,4 @@ reference.push(["SecurityPolicyViolationEvent.originalPolicy","https://developer
 reference.push(["SecurityPolicyViolationEvent.referrer","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/referrer","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.sample","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sample","59","63","15"])
 reference.push(["SecurityPolicyViolationEvent.sourceFile","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sourceFile","41","63","10"])
+reference.push(["SecurityPolicyViolationEvent.statusCode","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/statusCode","41","63","10"])
