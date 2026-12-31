@@ -254,7 +254,7 @@ reference.push(["SecurityPolicyViolationEvent.lineNumber","https://developer.moz
 reference.push(["SecurityPolicyViolationEvent.originalPolicy","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/originalPolicy","41","63","10","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.referrer","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/referrer","41","63","10","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.sample","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sample","59","63","15","59","63","15"])
-reference.push(["SecurityPolicyViolationEvent.sourceFile","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sourceFile","41","63","10"])
+reference.push(["SecurityPolicyViolationEvent.sourceFile","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sourceFile","41","63","10","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.statusCode","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/statusCode","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.violatedDirective","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/violatedDirective","41","63","10"])
 reference.push(["SubtleCrypto","https://developer.mozilla.org/docs/Web/API/SubtleCrypto","37","34","11"])
