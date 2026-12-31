@@ -296,7 +296,7 @@ reference.push(["TrustedTypePolicyFactory.isScript","https://developer.mozilla.o
 reference.push(["TrustedTypePolicyFactory.isScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isScriptURL","83","148","26","83","148","26"])
 reference.push(["AbortController","https://developer.mozilla.org/docs/Web/API/AbortController","66","57","12.1","66","57","12.2"])
 reference.push(["AbortController.AbortController","https://developer.mozilla.org/docs/Web/API/AbortController/AbortController","66","57","12.1","66","57","12.2"])
-reference.push(["AbortController.abort","https://developer.mozilla.org/docs/Web/API/AbortController/abort","66","57","12.1"])
+reference.push(["AbortController.abort","https://developer.mozilla.org/docs/Web/API/AbortController/abort","66","57","12.1","66","57","12.2"])
 reference.push(["AbortController.signal","https://developer.mozilla.org/docs/Web/API/AbortController/signal","66","57","12.1"])
 reference.push(["AbortSignal","https://developer.mozilla.org/docs/Web/API/AbortSignal","66","57","11.1"])
 reference.push(["AbortSignal.abort_event","https://developer.mozilla.org/docs/Web/API/AbortSignal/abort_event","66","57","11.1"])
