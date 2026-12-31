@@ -441,3 +441,4 @@ reference.push(["PushSubscription.getKey","https://developer.mozilla.org/docs/We
 reference.push(["PushSubscription.options","https://developer.mozilla.org/docs/Web/API/PushSubscription/options","54","44","16"])
 reference.push(["PushSubscription.toJSON","https://developer.mozilla.org/docs/Web/API/PushSubscription/toJSON","42","44","16"])
 reference.push(["PushSubscription.unsubscribe","https://developer.mozilla.org/docs/Web/API/PushSubscription/unsubscribe","42","44","16"])
+reference.push(["PushSubscriptionOptions","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions","54","44","16"])
