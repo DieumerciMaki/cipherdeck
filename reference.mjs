@@ -396,7 +396,7 @@ reference.push(["Notification.Notification","https://developer.mozilla.org/docs/
 reference.push(["Notification.actions","https://developer.mozilla.org/docs/Web/API/Notification/actions","53","152","no","53","152","no"])
 reference.push(["Notification.badge","https://developer.mozilla.org/docs/Web/API/Notification/badge","53","no","no","53","no","no"])
 reference.push(["Notification.body","https://developer.mozilla.org/docs/Web/API/Notification/body","33","26","11","42","26","16.4"])
-reference.push(["Notification.click_event","https://developer.mozilla.org/docs/Web/API/Notification/click_event","20","22","7"])
+reference.push(["Notification.click_event","https://developer.mozilla.org/docs/Web/API/Notification/click_event","20","22","7","42","22","16.4"])
 reference.push(["Notification.close","https://developer.mozilla.org/docs/Web/API/Notification/close","20","22","7"])
 reference.push(["Notification.close_event","https://developer.mozilla.org/docs/Web/API/Notification/close_event","20","22","7"])
 reference.push(["Notification.data","https://developer.mozilla.org/docs/Web/API/Notification/data","44","34","16"])
