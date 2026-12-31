@@ -424,3 +424,4 @@ reference.push(["PushEvent","https://developer.mozilla.org/docs/Web/API/PushEven
 reference.push(["PushEvent.PushEvent","https://developer.mozilla.org/docs/Web/API/PushEvent/PushEvent","42","44","16"])
 reference.push(["PushEvent.data","https://developer.mozilla.org/docs/Web/API/PushEvent/data","50","44","16"])
 reference.push(["PushManager","https://developer.mozilla.org/docs/Web/API/PushManager","42","44","16"])
+reference.push(["PushManager.getSubscription","https://developer.mozilla.org/docs/Web/API/PushManager/getSubscription","42","44","16"])
