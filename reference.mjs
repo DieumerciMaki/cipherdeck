@@ -138,3 +138,4 @@ reference.push(["HEAD","https://developer.mozilla.org/docs/Web/HTTP/Reference/Me
 reference.push(["OPTIONS","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/OPTIONS","1","1","1"])
 reference.push(["POST","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/POST","1","1","1"])
 reference.push(["PUT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/PUT","1","1","1"])
+reference.push(["AuthenticatorAssertionResponse","https://developer.mozilla.org/docs/Web/API/AuthenticatorAssertionResponse","67","60","13"])
