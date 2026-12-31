@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c0e10">
+<title>Cipherdeck · Developer tools</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<aside>
+ <strong class="logo"><svg viewBox="0 0 36 36" width="35" height="35" fill="none" stroke="currentColor" stroke-width="4"><path d="M29 10 18 4 5 11.5v13L18 32l11-6M30 17 18 11l-7 4v6l7 4 12-6"/></svg>Cipherdeck</strong>
+ <button id="search"><i data-i="search"></i>Search tools<kbd>Ctrl K</kbd></button>
+ <nav></nav>
+ <div class="bottom"><button id="guide"><i data-i="book-open"></i>Browser reference</button>
+ <a href="https://github.com/DieumerciMaki/cipherdeck" target="_blank" rel="noopener"><i data-i="code-xml"></i>Source code ↗</a></div>
+</aside>
+<button id="shade" aria-label="Dismiss navigation"></button>
+<main>
+<header><button id="menu" aria-label="Menu"><i data-i="menu"></i></button><i data-i="square-terminal"></i>Tools<i data-i="chevron-right"></i><span id="crumb"></span><small><em></em> Local processing</small></header>
+<article>
+<section class="hero"><canvas></canvas><div id="tag"></div><h1></h1><p id="description"></p></section>
+<div id="bar"><div id="modes"></div><label><input type="checkbox" id="safe"> URL-safe</label></div>
+<div class="panels">
+<section><div class="head"><i data-i="terminal"></i>Input<button id="paste"><i data-i="clipboard"></i>Paste</button><button id="clear" title="Clear input"><i data-i="trash-2"></i></button></div>
+<textarea id="input" spellcheck="false" aria-label="Input" placeholder="Enter your text here…"></textarea><footer id="left"></footer></section>
+<button id="swap" title="Swap input and output"><i data-i="arrow-left-right"></i></button>
+<section><div class="head"><i data-i="code-xml"></i>Output<button id="copy"><i data-i="copy"></i>Copy</button><button id="save" title="Download output"><i data-i="download"></i></button></div>
+<textarea readonly id="output" aria-label="Output" placeholder="Your result will appear here…"></textarea><footer id="right" aria-live="polite"></footer></section>
+</div>
+<div class="actions"><button id="run"></button><button id="example">Load example</button><span><i data-i="lock-keyhole"></i> Your data stays in your browser</span></div>
+</article>
+</main>
+<dialog><div class="head"><i data-i="search"></i><input type="search" aria-label="Search" id="query"><button id="close" title="Close"><i data-i="x"></i></button></div><div id="results"></div></dialog>
+</body></html>
