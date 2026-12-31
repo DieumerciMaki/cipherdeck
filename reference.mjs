@@ -64,7 +64,7 @@ reference.push(["Permissions-Policy-Report-Only","https://developer.mozilla.org/
 reference.push(["Priority","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Priority","124","128","no","124","128","no"])
 reference.push(["Proxy-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Proxy-Authenticate","1","1","1","18","4","1"])
 reference.push(["RTT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/RTT","67","no","no","67","no","no"])
-reference.push(["Range","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Range","1","1","1"])
+reference.push(["Range","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Range","1","1","1","18","4","1"])
 reference.push(["Referer","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Referer","1","1","1"])
 reference.push(["Referrer-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Referrer-Policy","56","50","11.1"])
 reference.push(["Refresh","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Refresh","1","1","1"])
