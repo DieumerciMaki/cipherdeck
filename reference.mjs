@@ -347,3 +347,4 @@ reference.push(["ClipboardItem.presentationStyle","https://developer.mozilla.org
 reference.push(["ClipboardItem.supports_static","https://developer.mozilla.org/docs/Web/API/ClipboardItem/supports_static","121","127","18.4"])
 reference.push(["ClipboardItem.types","https://developer.mozilla.org/docs/Web/API/ClipboardItem/types","76","127","13.1"])
 reference.push(["FetchEvent","https://developer.mozilla.org/docs/Web/API/FetchEvent","40","44","11.1"])
+reference.push(["FetchEvent.FetchEvent","https://developer.mozilla.org/docs/Web/API/FetchEvent/FetchEvent","44","44","11.1"])
