@@ -274,7 +274,7 @@ reference.push(["TrustedHTML","https://developer.mozilla.org/docs/Web/API/Truste
 reference.push(["TrustedHTML.toJSON","https://developer.mozilla.org/docs/Web/API/TrustedHTML/toJSON","90","148","26","90","148","26"])
 reference.push(["TrustedHTML.toString","https://developer.mozilla.org/docs/Web/API/TrustedHTML/toString","83","148","26","83","148","26"])
 reference.push(["TrustedScript","https://developer.mozilla.org/docs/Web/API/TrustedScript","83","148","26","83","148","26"])
-reference.push(["TrustedScript.toJSON","https://developer.mozilla.org/docs/Web/API/TrustedScript/toJSON","90","148","26"])
+reference.push(["TrustedScript.toJSON","https://developer.mozilla.org/docs/Web/API/TrustedScript/toJSON","90","148","26","90","148","26"])
 reference.push(["TrustedScript.toString","https://developer.mozilla.org/docs/Web/API/TrustedScript/toString","83","148","26"])
 reference.push(["TrustedScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedScriptURL","83","148","26"])
 reference.push(["TrustedScriptURL.toJSON","https://developer.mozilla.org/docs/Web/API/TrustedScriptURL/toJSON","90","148","26"])
