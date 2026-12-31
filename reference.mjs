@@ -131,7 +131,7 @@ reference.push(["WWW-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/
 reference.push(["X-Content-Type-Options","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-Content-Type-Options","64","50","11","64","50","11"])
 reference.push(["X-DNS-Prefetch-Control","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-DNS-Prefetch-Control","1","2","no","18","4","no"])
 reference.push(["X-Frame-Options","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-Frame-Options","4","4","4","18","4","3.2"])
-reference.push(["CONNECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/CONNECT","1","1","1"])
+reference.push(["CONNECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/CONNECT","1","1","1","18","4","1"])
 reference.push(["DELETE","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/DELETE","1","1","1"])
 reference.push(["GET","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/GET","1","1","1"])
 reference.push(["HEAD","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/HEAD","1","1","1"])
