@@ -215,7 +215,7 @@ reference.push(["PublicKeyCredential","https://developer.mozilla.org/docs/Web/AP
 reference.push(["PublicKeyCredential.authenticatorAttachment","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/authenticatorAttachment","98","120","15.5","98","120","15.5"])
 reference.push(["PublicKeyCredential.getClientCapabilities_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/getClientCapabilities_static","133","135","17.4","133","135","17.4"])
 reference.push(["PublicKeyCredential.getClientExtensionResults","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/getClientExtensionResults","67","60","13","70","92","13"])
-reference.push(["PublicKeyCredential.isConditionalMediationAvailable_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/isConditionalMediationAvailable_static","108","119","16"])
+reference.push(["PublicKeyCredential.isConditionalMediationAvailable_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/isConditionalMediationAvailable_static","108","119","16","108","119","16"])
 reference.push(["PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/isUserVerifyingPlatformAuthenticatorAvailable_static","67","60","13"])
 reference.push(["PublicKeyCredential.parseCreationOptionsFromJSON_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/parseCreationOptionsFromJSON_static","129","119","18.4"])
 reference.push(["PublicKeyCredential.parseRequestOptionsFromJSON_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/parseRequestOptionsFromJSON_static","129","119","18.4"])
