@@ -378,7 +378,7 @@ reference.push(["MessageChannel","https://developer.mozilla.org/docs/Web/API/Mes
 reference.push(["MessageChannel.MessageChannel","https://developer.mozilla.org/docs/Web/API/MessageChannel/MessageChannel","2","41","5","18","41","4.2"])
 reference.push(["MessageChannel.port1","https://developer.mozilla.org/docs/Web/API/MessageChannel/port1","2","41","5","18","41","4.2"])
 reference.push(["MessageChannel.port2","https://developer.mozilla.org/docs/Web/API/MessageChannel/port2","2","41","5","18","41","4.2"])
-reference.push(["MessageEvent","https://developer.mozilla.org/docs/Web/API/MessageEvent","2","3","4"])
+reference.push(["MessageEvent","https://developer.mozilla.org/docs/Web/API/MessageEvent","2","3","4","18","4","3.2"])
 reference.push(["MessageEvent.MessageEvent","https://developer.mozilla.org/docs/Web/API/MessageEvent/MessageEvent","16","26","6"])
 reference.push(["MessageEvent.data","https://developer.mozilla.org/docs/Web/API/MessageEvent/data","2","3","4"])
 reference.push(["MessageEvent.lastEventId","https://developer.mozilla.org/docs/Web/API/MessageEvent/lastEventId","2","3","4"])
