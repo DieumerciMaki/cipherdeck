@@ -475,3 +475,4 @@ reference.push(["Request.textStream","https://developer.mozilla.org/docs/Web/API
 reference.push(["Request.url","https://developer.mozilla.org/docs/Web/API/Request/url","40","39","10.1"])
 reference.push(["Response","https://developer.mozilla.org/docs/Web/API/Response","42","39","10.1"])
 reference.push(["Response.Response","https://developer.mozilla.org/docs/Web/API/Response/Response","40","39","10.1"])
+reference.push(["Response.arrayBuffer","https://developer.mozilla.org/docs/Web/API/Response/arrayBuffer","42","39","10.1"])
