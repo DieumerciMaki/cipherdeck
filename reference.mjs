@@ -464,3 +464,4 @@ reference.push(["Request.isReloadNavigation","https://developer.mozilla.org/docs
 reference.push(["Request.json","https://developer.mozilla.org/docs/Web/API/Request/json","42","39","10.1"])
 reference.push(["Request.keepalive","https://developer.mozilla.org/docs/Web/API/Request/keepalive","66","133","13"])
 reference.push(["Request.method","https://developer.mozilla.org/docs/Web/API/Request/method","40","39","10.1"])
+reference.push(["Request.mode","https://developer.mozilla.org/docs/Web/API/Request/mode","40","39","10.1"])
