@@ -67,3 +67,4 @@ reference.push(["RTT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Hea
 reference.push(["Range","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Range","1","1","1"])
 reference.push(["Referer","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Referer","1","1","1"])
 reference.push(["Referrer-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Referrer-Policy","56","50","11.1"])
+reference.push(["Refresh","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Refresh","1","1","1"])
