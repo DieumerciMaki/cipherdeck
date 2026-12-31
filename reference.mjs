@@ -395,3 +395,4 @@ reference.push(["Notification","https://developer.mozilla.org/docs/Web/API/Notif
 reference.push(["Notification.Notification","https://developer.mozilla.org/docs/Web/API/Notification/Notification","20","22","7"])
 reference.push(["Notification.actions","https://developer.mozilla.org/docs/Web/API/Notification/actions","53","152","no"])
 reference.push(["Notification.badge","https://developer.mozilla.org/docs/Web/API/Notification/badge","53","no","no"])
+reference.push(["Notification.body","https://developer.mozilla.org/docs/Web/API/Notification/body","33","26","11"])
