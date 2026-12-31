@@ -246,3 +246,4 @@ reference.push(["Sanitizer.setDataAttributes","https://developer.mozilla.org/doc
 reference.push(["SecurityPolicyViolationEvent","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.SecurityPolicyViolationEvent","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/SecurityPolicyViolationEvent","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.blockedURI","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/blockedURI","41","63","10"])
+reference.push(["SecurityPolicyViolationEvent.columnNumber","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/columnNumber","41","63","10"])
