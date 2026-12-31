@@ -249,7 +249,7 @@ reference.push(["SecurityPolicyViolationEvent.blockedURI","https://developer.moz
 reference.push(["SecurityPolicyViolationEvent.columnNumber","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/columnNumber","41","63","10","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.disposition","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/disposition","56","63","15","56","63","15"])
 reference.push(["SecurityPolicyViolationEvent.documentURI","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/documentURI","41","63","10","41","63","10"])
-reference.push(["SecurityPolicyViolationEvent.effectiveDirective","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/effectiveDirective","41","63","10"])
+reference.push(["SecurityPolicyViolationEvent.effectiveDirective","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/effectiveDirective","41","63","10","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.lineNumber","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/lineNumber","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.originalPolicy","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/originalPolicy","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.referrer","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/referrer","41","63","10"])
