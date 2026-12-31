@@ -415,7 +415,7 @@ reference.push(["Notification.show_event","https://developer.mozilla.org/docs/We
 reference.push(["Notification.silent","https://developer.mozilla.org/docs/Web/API/Notification/silent","43","132","16.6","43","132","16.6"])
 reference.push(["Notification.tag","https://developer.mozilla.org/docs/Web/API/Notification/tag","20","26","no","42","26","no"])
 reference.push(["Notification.timestamp","https://developer.mozilla.org/docs/Web/API/Notification/timestamp","50","no","no","50","no","no"])
-reference.push(["Notification.title","https://developer.mozilla.org/docs/Web/API/Notification/title","33","26","11"])
+reference.push(["Notification.title","https://developer.mozilla.org/docs/Web/API/Notification/title","33","26","11","42","26","16.4"])
 reference.push(["NotificationEvent","https://developer.mozilla.org/docs/Web/API/NotificationEvent","42","44","16"])
 reference.push(["NotificationEvent.NotificationEvent","https://developer.mozilla.org/docs/Web/API/NotificationEvent/NotificationEvent","42","44","16"])
 reference.push(["NotificationEvent.action","https://developer.mozilla.org/docs/Web/API/NotificationEvent/action","48","152","no"])
