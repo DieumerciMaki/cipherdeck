@@ -263,7 +263,7 @@ reference.push(["SubtleCrypto.deriveBits","https://developer.mozilla.org/docs/We
 reference.push(["SubtleCrypto.deriveKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/deriveKey","41","34","11","41","34","11"])
 reference.push(["SubtleCrypto.digest","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/digest","41","34","7","41","34","7"])
 reference.push(["SubtleCrypto.encrypt","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/encrypt","37","34","7","37","34","7"])
-reference.push(["SubtleCrypto.exportKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/exportKey","37","34","7"])
+reference.push(["SubtleCrypto.exportKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/exportKey","37","34","7","37","34","7"])
 reference.push(["SubtleCrypto.generateKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/generateKey","37","34","7"])
 reference.push(["SubtleCrypto.importKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/importKey","37","34","7"])
 reference.push(["SubtleCrypto.sign","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/sign","37","34","7"])
