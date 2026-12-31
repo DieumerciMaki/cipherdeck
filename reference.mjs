@@ -92,3 +92,4 @@ reference.push(["Sec-CH-Width","https://developer.mozilla.org/docs/Web/HTTP/Refe
 reference.push(["Sec-Fetch-Dest","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Dest","80","90","16.4"])
 reference.push(["Sec-Fetch-Mode","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Mode","76","90","16.4"])
 reference.push(["Sec-Fetch-Site","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Site","76","90","16.4"])
+reference.push(["Sec-Fetch-Storage-Access","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Storage-Access","133","147","no"])
