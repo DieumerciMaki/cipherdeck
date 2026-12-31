@@ -253,3 +253,4 @@ reference.push(["SecurityPolicyViolationEvent.effectiveDirective","https://devel
 reference.push(["SecurityPolicyViolationEvent.lineNumber","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/lineNumber","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.originalPolicy","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/originalPolicy","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.referrer","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/referrer","41","63","10"])
+reference.push(["SecurityPolicyViolationEvent.sample","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sample","59","63","15"])
