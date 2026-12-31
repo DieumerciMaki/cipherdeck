@@ -432,3 +432,4 @@ reference.push(["PushMessageData","https://developer.mozilla.org/docs/Web/API/Pu
 reference.push(["PushMessageData.arrayBuffer","https://developer.mozilla.org/docs/Web/API/PushMessageData/arrayBuffer","50","44","16"])
 reference.push(["PushMessageData.blob","https://developer.mozilla.org/docs/Web/API/PushMessageData/blob","50","44","16"])
 reference.push(["PushMessageData.bytes","https://developer.mozilla.org/docs/Web/API/PushMessageData/bytes","132","128","18"])
+reference.push(["PushMessageData.json","https://developer.mozilla.org/docs/Web/API/PushMessageData/json","50","44","16"])
