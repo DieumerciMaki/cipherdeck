@@ -115,7 +115,7 @@ reference.push(["Set-Cookie","https://developer.mozilla.org/docs/Web/HTTP/Refere
 reference.push(["Set-Login","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Set-Login","120","138","no","120","138","no"])
 reference.push(["SourceMap","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/SourceMap","18","55","7","18","55","7"])
 reference.push(["Speculation-Rules","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Speculation-Rules","121","preview","27.3","121","no","27.3"])
-reference.push(["Strict-Transport-Security","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security","4","4","7"])
+reference.push(["Strict-Transport-Security","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security","4","4","7","18","4","7"])
 reference.push(["Supports-Loading-Mode","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Supports-Loading-Mode","109","no","no"])
 reference.push(["TE","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/TE","1","1","1"])
 reference.push(["Timing-Allow-Origin","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Timing-Allow-Origin","54","45","11"])
