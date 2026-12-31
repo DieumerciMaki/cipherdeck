@@ -473,7 +473,7 @@ reference.push(["Request.targetAddressSpace","https://developer.mozilla.org/docs
 reference.push(["Request.text","https://developer.mozilla.org/docs/Web/API/Request/text","42","39","10.1","42","39","10.3"])
 reference.push(["Request.textStream","https://developer.mozilla.org/docs/Web/API/Request/textStream","151","no","no","151","no","no"])
 reference.push(["Request.url","https://developer.mozilla.org/docs/Web/API/Request/url","40","39","10.1","40","39","10.3"])
-reference.push(["Response","https://developer.mozilla.org/docs/Web/API/Response","42","39","10.1"])
+reference.push(["Response","https://developer.mozilla.org/docs/Web/API/Response","42","39","10.1","42","39","10.3"])
 reference.push(["Response.Response","https://developer.mozilla.org/docs/Web/API/Response/Response","40","39","10.1"])
 reference.push(["Response.arrayBuffer","https://developer.mozilla.org/docs/Web/API/Response/arrayBuffer","42","39","10.1"])
 reference.push(["Response.blob","https://developer.mozilla.org/docs/Web/API/Response/blob","42","39","10.1"])
