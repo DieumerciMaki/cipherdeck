@@ -129,3 +129,4 @@ reference.push(["Vary","https://developer.mozilla.org/docs/Web/HTTP/Reference/He
 reference.push(["Via","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Via","1","1","1"])
 reference.push(["WWW-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/WWW-Authenticate","1","1","1"])
 reference.push(["X-Content-Type-Options","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-Content-Type-Options","64","50","11"])
+reference.push(["X-DNS-Prefetch-Control","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-DNS-Prefetch-Control","1","2","no"])
