@@ -165,3 +165,4 @@ reference.push(["CookieStoreManager.getSubscriptions","https://developer.mozilla
 reference.push(["CookieStoreManager.subscribe","https://developer.mozilla.org/docs/Web/API/CookieStoreManager/subscribe","87","140","no"])
 reference.push(["CookieStoreManager.unsubscribe","https://developer.mozilla.org/docs/Web/API/CookieStoreManager/unsubscribe","87","140","no"])
 reference.push(["Credential","https://developer.mozilla.org/docs/Web/API/Credential","51","60","13"])
+reference.push(["Credential.id","https://developer.mozilla.org/docs/Web/API/Credential/id","51","60","13"])
