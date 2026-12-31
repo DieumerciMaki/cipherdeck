@@ -243,3 +243,4 @@ reference.push(["Sanitizer.removeUnsafe","https://developer.mozilla.org/docs/Web
 reference.push(["Sanitizer.replaceElementWithChildren","https://developer.mozilla.org/docs/Web/API/Sanitizer/replaceElementWithChildren","146","148","no"])
 reference.push(["Sanitizer.setComments","https://developer.mozilla.org/docs/Web/API/Sanitizer/setComments","146","148","no"])
 reference.push(["Sanitizer.setDataAttributes","https://developer.mozilla.org/docs/Web/API/Sanitizer/setDataAttributes","146","148","no"])
+reference.push(["SecurityPolicyViolationEvent","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent","41","63","10"])
