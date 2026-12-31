@@ -193,7 +193,7 @@ reference.push(["IdentityCredential.isAutoSelected","https://developer.mozilla.o
 reference.push(["IdentityCredential.token","https://developer.mozilla.org/docs/Web/API/IdentityCredential/token","108","no","no","108","no","no"])
 reference.push(["IdentityCredentialError","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError","120","no","no","120","no","no"])
 reference.push(["IdentityCredentialError.IdentityCredentialError","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/IdentityCredentialError","120","no","no","120","no","no"])
-reference.push(["IdentityCredentialError.error","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/error","144","no","no"])
+reference.push(["IdentityCredentialError.error","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/error","144","no","no","144","no","no"])
 reference.push(["IdentityCredentialError.url","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/url","120","no","no"])
 reference.push(["IdentityProvider","https://developer.mozilla.org/docs/Web/API/IdentityProvider","116","no","no"])
 reference.push(["IdentityProvider.close_static","https://developer.mozilla.org/docs/Web/API/IdentityProvider/close_static","120","no","no"])
