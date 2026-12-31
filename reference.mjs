@@ -222,3 +222,4 @@ reference.push(["PublicKeyCredential.parseRequestOptionsFromJSON_static","https:
 reference.push(["PublicKeyCredential.rawId","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/rawId","67","60","13"])
 reference.push(["PublicKeyCredential.response","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/response","67","60","13"])
 reference.push(["PublicKeyCredential.signalAllAcceptedCredentials_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/signalAllAcceptedCredentials_static","132","no","26"])
+reference.push(["PublicKeyCredential.signalCurrentUserDetails_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/signalCurrentUserDetails_static","132","no","26"])
