@@ -144,7 +144,7 @@ reference.push(["AuthenticatorAssertionResponse.signature","https://developer.mo
 reference.push(["AuthenticatorAssertionResponse.userHandle","https://developer.mozilla.org/docs/Web/API/AuthenticatorAssertionResponse/userHandle","67","60","13","70","92","13"])
 reference.push(["AuthenticatorAttestationResponse","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse","67","60","13","70","92","13"])
 reference.push(["AuthenticatorAttestationResponse.attestationObject","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/attestationObject","67","60","13","70","92","13"])
-reference.push(["AuthenticatorAttestationResponse.getAuthenticatorData","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getAuthenticatorData","85","119","16"])
+reference.push(["AuthenticatorAttestationResponse.getAuthenticatorData","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getAuthenticatorData","85","119","16","85","119","16"])
 reference.push(["AuthenticatorAttestationResponse.getPublicKey","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getPublicKey","85","119","16"])
 reference.push(["AuthenticatorAttestationResponse.getPublicKeyAlgorithm","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getPublicKeyAlgorithm","85","119","16"])
 reference.push(["AuthenticatorAttestationResponse.getTransports","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getTransports","74","119","16"])
