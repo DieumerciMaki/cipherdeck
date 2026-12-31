@@ -96,3 +96,4 @@ reference.push(["Sec-Fetch-Storage-Access","https://developer.mozilla.org/docs/W
 reference.push(["Sec-Fetch-User","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-User","76","90","no"])
 reference.push(["Sec-GPC","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-GPC","159","120","27.3"])
 reference.push(["Sec-Private-State-Token","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Private-State-Token","117","no","no"])
+reference.push(["Sec-Private-State-Token-Crypto-Version","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Private-State-Token-Crypto-Version","117","no","no"])
