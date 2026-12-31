@@ -272,3 +272,4 @@ reference.push(["SubtleCrypto.verify","https://developer.mozilla.org/docs/Web/AP
 reference.push(["SubtleCrypto.wrapKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/wrapKey","37","34","7"])
 reference.push(["TrustedHTML","https://developer.mozilla.org/docs/Web/API/TrustedHTML","83","148","26"])
 reference.push(["TrustedHTML.toJSON","https://developer.mozilla.org/docs/Web/API/TrustedHTML/toJSON","90","148","26"])
+reference.push(["TrustedHTML.toString","https://developer.mozilla.org/docs/Web/API/TrustedHTML/toString","83","148","26"])
