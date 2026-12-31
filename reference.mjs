@@ -454,7 +454,7 @@ reference.push(["Request.bytes","https://developer.mozilla.org/docs/Web/API/Requ
 reference.push(["Request.cache","https://developer.mozilla.org/docs/Web/API/Request/cache","64","48","10.1","64","48","10.3"])
 reference.push(["Request.clone","https://developer.mozilla.org/docs/Web/API/Request/clone","40","39","10.1","40","39","10.3"])
 reference.push(["Request.credentials","https://developer.mozilla.org/docs/Web/API/Request/credentials","40","39","10.1","40","39","10.3"])
-reference.push(["Request.destination","https://developer.mozilla.org/docs/Web/API/Request/destination","65","61","10.1"])
+reference.push(["Request.destination","https://developer.mozilla.org/docs/Web/API/Request/destination","65","61","10.1","65","61","10.3"])
 reference.push(["Request.duplex","https://developer.mozilla.org/docs/Web/API/Request/duplex","131","162","27.3"])
 reference.push(["Request.formData","https://developer.mozilla.org/docs/Web/API/Request/formData","60 (partial)","39","14.1"])
 reference.push(["Request.headers","https://developer.mozilla.org/docs/Web/API/Request/headers","40","39","10.1"])
