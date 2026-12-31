@@ -282,7 +282,7 @@ reference.push(["TrustedScriptURL.toString","https://developer.mozilla.org/docs/
 reference.push(["TrustedTypePolicy","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy","83","148","26","83","148","26"])
 reference.push(["TrustedTypePolicy.createHTML","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createHTML","83","148","26","83","148","26"])
 reference.push(["TrustedTypePolicy.createScript","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScript","83","148","26","83","148","26"])
-reference.push(["TrustedTypePolicy.createScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScriptURL","83","148","26"])
+reference.push(["TrustedTypePolicy.createScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScriptURL","83","148","26","83","148","26"])
 reference.push(["TrustedTypePolicy.name","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/name","83","148","26"])
 reference.push(["TrustedTypePolicyFactory","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.createPolicy","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/createPolicy","83","148","26"])
