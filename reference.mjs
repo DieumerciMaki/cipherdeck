@@ -408,3 +408,4 @@ reference.push(["Notification.lang","https://developer.mozilla.org/docs/Web/API/
 reference.push(["Notification.maxActions_static","https://developer.mozilla.org/docs/Web/API/Notification/maxActions_static","48","152","no"])
 reference.push(["Notification.navigate","https://developer.mozilla.org/docs/Web/API/Notification/navigate","no","158","18.5"])
 reference.push(["Notification.permission_static","https://developer.mozilla.org/docs/Web/API/Notification/permission_static","32","22","7"])
+reference.push(["Notification.renotify","https://developer.mozilla.org/docs/Web/API/Notification/renotify","50","no","no"])
