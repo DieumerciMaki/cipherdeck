@@ -63,3 +63,4 @@ reference.push(["Permissions-Policy","https://developer.mozilla.org/docs/Web/HTT
 reference.push(["Permissions-Policy-Report-Only","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy-Report-Only","120","no","no"])
 reference.push(["Priority","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Priority","124","128","no"])
 reference.push(["Proxy-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Proxy-Authenticate","1","1","1"])
+reference.push(["RTT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/RTT","67","no","no"])
