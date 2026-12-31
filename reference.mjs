@@ -220,3 +220,4 @@ reference.push(["PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailab
 reference.push(["PublicKeyCredential.parseCreationOptionsFromJSON_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/parseCreationOptionsFromJSON_static","129","119","18.4"])
 reference.push(["PublicKeyCredential.parseRequestOptionsFromJSON_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/parseRequestOptionsFromJSON_static","129","119","18.4"])
 reference.push(["PublicKeyCredential.rawId","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/rawId","67","60","13"])
+reference.push(["PublicKeyCredential.response","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/response","67","60","13"])
