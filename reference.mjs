@@ -362,3 +362,4 @@ reference.push(["Headers.append","https://developer.mozilla.org/docs/Web/API/Hea
 reference.push(["Headers.delete","https://developer.mozilla.org/docs/Web/API/Headers/delete","42","39","10.1"])
 reference.push(["Headers.entries","https://developer.mozilla.org/docs/Web/API/Headers/entries","42","44","10.1"])
 reference.push(["Headers.forEach","https://developer.mozilla.org/docs/Web/API/Headers/forEach","42","47","10.1"])
+reference.push(["Headers.get","https://developer.mozilla.org/docs/Web/API/Headers/get","42","39","10.1"])
