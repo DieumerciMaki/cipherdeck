@@ -17,6 +17,12 @@ const input = $("#input"),
   modal = $("dialog"),
   query = $("#query");
 const groups = ["Encoding", "", "", "Security", "Utilities", "", ""];
+const toolSlug = (name) => name.toLowerCase().replaceAll(" ", "-");
+function selectFromAddress() {
+  const slug = location.hash.slice(1);
+  const index = tools.findIndex(([name]) => toolSlug(name) === slug);
+  select(Math.max(index, 0), false);
+}
 const drafts = tools.map((t) => ({ text: t[3], mode: 0 }));
 let current = 0,
   revision = 0;
@@ -34,10 +40,13 @@ const links = tools.map(([name, glyph], i) => {
     select(i),
   );
 });
-function select(i) {
+function select(i, updateAddress = true) {
   document.body.classList.remove("open");
   current = i;
   const [name, , description, , ...modes] = tools[i];
+  if (updateAddress && location.hash !== "#" + toolSlug(name)) {
+    history.pushState(null, "", "#" + toolSlug(name));
+  }
   $("#crumb").textContent = $("h1").textContent = name;
   document.title = name + " · Cipherdeck";
   $("#tag").textContent = groups
@@ -45,7 +54,11 @@ function select(i) {
     .filter(Boolean)
     .at(-1);
   $("#description").textContent = description;
-  links.forEach((el, n) => el.classList.toggle("active", i === n));
+  links.forEach((el, n) => {
+    el.classList.toggle("active", i === n);
+    if (i === n) el.setAttribute("aria-current", "page");
+    else el.removeAttribute("aria-current");
+  });
   safe.parentElement.hidden = i !== 0;
   $("#swap").hidden = i === 3 || i === 5;
   input.value = drafts[i].text;
@@ -210,5 +223,6 @@ document.onkeydown = (e) => {
   if (e.key === "Enter" && modal.open && e.target === query)
     $("#results").firstElementChild?.click();
 };
-select(0);
+window.addEventListener("hashchange", selectFromAddress);
+selectFromAddress();
 new ResizeObserver(() => draw($("canvas"))).observe($(".hero"));
