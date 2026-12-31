@@ -125,7 +125,7 @@ reference.push(["Upgrade","https://developer.mozilla.org/docs/Web/HTTP/Reference
 reference.push(["Upgrade-Insecure-Requests","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Upgrade-Insecure-Requests","44","48","10.1","44","48","10.3"])
 reference.push(["Use-As-Dictionary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Use-As-Dictionary","130","161","no","130","161","no"])
 reference.push(["User-Agent","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/User-Agent","1","1","1","18","4","1"])
-reference.push(["Vary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Vary","1","1","1"])
+reference.push(["Vary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Vary","1","1","1","18","4","1"])
 reference.push(["Via","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Via","1","1","1"])
 reference.push(["WWW-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/WWW-Authenticate","1","1","1"])
 reference.push(["X-Content-Type-Options","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-Content-Type-Options","64","50","11"])
