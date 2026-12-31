@@ -69,7 +69,7 @@ reference.push(["Referer","https://developer.mozilla.org/docs/Web/HTTP/Reference
 reference.push(["Referrer-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Referrer-Policy","56","50","11.1","56","50","12"])
 reference.push(["Refresh","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Refresh","1","1","1","18","4","1"])
 reference.push(["Reporting-Endpoints","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Reporting-Endpoints","96","130","16.4","96","130","16.4"])
-reference.push(["Retry-After","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Retry-After","24","no","no"])
+reference.push(["Retry-After","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Retry-After","24","no","no","25","no","no"])
 reference.push(["Save-Data","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Save-Data","49","no","no"])
 reference.push(["Sec-CH-DPR","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-DPR","97","no","no"])
 reference.push(["Sec-CH-Device-Memory","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-Device-Memory","97","no","no"])
