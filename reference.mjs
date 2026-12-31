@@ -285,3 +285,4 @@ reference.push(["TrustedTypePolicy.createScript","https://developer.mozilla.org/
 reference.push(["TrustedTypePolicy.createScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScriptURL","83","148","26"])
 reference.push(["TrustedTypePolicy.name","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/name","83","148","26"])
 reference.push(["TrustedTypePolicyFactory","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory","83","148","26"])
+reference.push(["TrustedTypePolicyFactory.createPolicy","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/createPolicy","83","148","26"])
