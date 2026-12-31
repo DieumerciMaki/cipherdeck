@@ -393,3 +393,4 @@ reference.push(["MessagePort.postMessage","https://developer.mozilla.org/docs/We
 reference.push(["MessagePort.start","https://developer.mozilla.org/docs/Web/API/MessagePort/start","2","41","5"])
 reference.push(["Notification","https://developer.mozilla.org/docs/Web/API/Notification","20","22","7"])
 reference.push(["Notification.Notification","https://developer.mozilla.org/docs/Web/API/Notification/Notification","20","22","7"])
+reference.push(["Notification.actions","https://developer.mozilla.org/docs/Web/API/Notification/actions","53","152","no"])
