@@ -260,3 +260,4 @@ reference.push(["SecurityPolicyViolationEvent.violatedDirective","https://develo
 reference.push(["SubtleCrypto","https://developer.mozilla.org/docs/Web/API/SubtleCrypto","37","34","11"])
 reference.push(["SubtleCrypto.decrypt","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/decrypt","37","34","7"])
 reference.push(["SubtleCrypto.deriveBits","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/deriveBits","41","34","11"])
+reference.push(["SubtleCrypto.deriveKey","https://developer.mozilla.org/docs/Web/API/SubtleCrypto/deriveKey","41","34","11"])
