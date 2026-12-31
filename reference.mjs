@@ -42,7 +42,7 @@ reference.push(["ECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Hea
 reference.push(["ETag","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/ETag","1","1","1","18","4","1"])
 reference.push(["Expires","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Expires","1","1","1","18","4","1"])
 reference.push(["From","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/From","1","1","1","18","4","1"])
-reference.push(["Host","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Host","1","1","1"])
+reference.push(["Host","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Host","1","1","1","18","4","1"])
 reference.push(["Idempotency-Key","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Idempotency-Key","no","check MDN","no"])
 reference.push(["If-Match","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/If-Match","1","1","1"])
 reference.push(["If-Modified-Since","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/If-Modified-Since","1","1","1"])
