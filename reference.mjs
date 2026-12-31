@@ -149,3 +149,4 @@ reference.push(["AuthenticatorAttestationResponse.getPublicKey","https://develop
 reference.push(["AuthenticatorAttestationResponse.getPublicKeyAlgorithm","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getPublicKeyAlgorithm","85","119","16"])
 reference.push(["AuthenticatorAttestationResponse.getTransports","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getTransports","74","119","16"])
 reference.push(["AuthenticatorResponse","https://developer.mozilla.org/docs/Web/API/AuthenticatorResponse","67","60","13"])
+reference.push(["AuthenticatorResponse.clientDataJSON","https://developer.mozilla.org/docs/Web/API/AuthenticatorResponse/clientDataJSON","67","60","13"])
