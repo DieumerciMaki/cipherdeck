@@ -348,7 +348,7 @@ reference.push(["ClipboardItem.supports_static","https://developer.mozilla.org/d
 reference.push(["ClipboardItem.types","https://developer.mozilla.org/docs/Web/API/ClipboardItem/types","76","127","13.1","84","127","13.4"])
 reference.push(["FetchEvent","https://developer.mozilla.org/docs/Web/API/FetchEvent","40","44","11.1","40","44","11.3"])
 reference.push(["FetchEvent.FetchEvent","https://developer.mozilla.org/docs/Web/API/FetchEvent/FetchEvent","44","44","11.1","44","44","11.3"])
-reference.push(["FetchEvent.clientId","https://developer.mozilla.org/docs/Web/API/FetchEvent/clientId","49","45","11.1"])
+reference.push(["FetchEvent.clientId","https://developer.mozilla.org/docs/Web/API/FetchEvent/clientId","49","45","11.1","49","45","11.3"])
 reference.push(["FetchEvent.handled","https://developer.mozilla.org/docs/Web/API/FetchEvent/handled","86","84","16"])
 reference.push(["FetchEvent.preloadResponse","https://developer.mozilla.org/docs/Web/API/FetchEvent/preloadResponse","59","99","15.4"])
 reference.push(["FetchEvent.request","https://developer.mozilla.org/docs/Web/API/FetchEvent/request","40","44","11.1"])
