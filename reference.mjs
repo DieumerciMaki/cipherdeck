@@ -161,7 +161,7 @@ reference.push(["CookieStore.get","https://developer.mozilla.org/docs/Web/API/Co
 reference.push(["CookieStore.getAll","https://developer.mozilla.org/docs/Web/API/CookieStore/getAll","87","140","18.4","87","140","18.4"])
 reference.push(["CookieStore.set","https://developer.mozilla.org/docs/Web/API/CookieStore/set","87","140","18.4","87","140","18.4"])
 reference.push(["CookieStoreManager","https://developer.mozilla.org/docs/Web/API/CookieStoreManager","87","140","no","87","140","no"])
-reference.push(["CookieStoreManager.getSubscriptions","https://developer.mozilla.org/docs/Web/API/CookieStoreManager/getSubscriptions","87","140","no"])
+reference.push(["CookieStoreManager.getSubscriptions","https://developer.mozilla.org/docs/Web/API/CookieStoreManager/getSubscriptions","87","140","no","87","140","no"])
 reference.push(["CookieStoreManager.subscribe","https://developer.mozilla.org/docs/Web/API/CookieStoreManager/subscribe","87","140","no"])
 reference.push(["CookieStoreManager.unsubscribe","https://developer.mozilla.org/docs/Web/API/CookieStoreManager/unsubscribe","87","140","no"])
 reference.push(["Credential","https://developer.mozilla.org/docs/Web/API/Credential","51","60","13"])
