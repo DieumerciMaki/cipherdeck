@@ -406,3 +406,4 @@ reference.push(["Notification.icon","https://developer.mozilla.org/docs/Web/API/
 reference.push(["Notification.image","https://developer.mozilla.org/docs/Web/API/Notification/image","56","no","no"])
 reference.push(["Notification.lang","https://developer.mozilla.org/docs/Web/API/Notification/lang","33","26","11"])
 reference.push(["Notification.maxActions_static","https://developer.mozilla.org/docs/Web/API/Notification/maxActions_static","48","152","no"])
+reference.push(["Notification.navigate","https://developer.mozilla.org/docs/Web/API/Notification/navigate","no","158","18.5"])
