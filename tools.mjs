@@ -1,3 +1,4 @@
+import {formatJSON} from './format.mjs'
 import {base64,bytes,hex,fromHex} from './codec.mjs'
 export const tools=[
  ['Base64','binary','Encode and decode text using Base64.','Hello, developers!','Encode','Decode','URL-safe'],
@@ -15,7 +16,7 @@ export async function transform(i,text,mode,safe){
  case 1:return mode?decodeURIComponent(text):encodeURIComponent(text)
  case 2:return mode?fromHex(text):hex(bytes(text))
  case 3:return hex(new Uint8Array(await crypto.subtle.digest(tools[i][4+mode],bytes(text))))
- case 4:return JSON.stringify(JSON.parse(text),null,mode?0:2)
+ case 4:return formatJSON(text,mode)
  case 5:
    if(!/^([1-9]\d?|100)$/.test(text)) throw Error('Choose a count from 1 to 100.')
    return Array.from({length:+text},()=>crypto.randomUUID()).join('\n')
@@ -26,3 +27,4 @@ export async function transform(i,text,mode,safe){
  }
  }
 }
+
