@@ -113,3 +113,4 @@ reference.push(["Service-Worker-Allowed","https://developer.mozilla.org/docs/Web
 reference.push(["Service-Worker-Navigation-Preload","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Service-Worker-Navigation-Preload","59","preview","15.4"])
 reference.push(["Set-Cookie","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Set-Cookie","1","1","1"])
 reference.push(["Set-Login","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Set-Login","120","138","no"])
+reference.push(["SourceMap","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/SourceMap","18","55","7"])
