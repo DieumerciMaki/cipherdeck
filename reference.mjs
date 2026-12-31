@@ -235,7 +235,7 @@ reference.push(["Sanitizer.Sanitizer","https://developer.mozilla.org/docs/Web/AP
 reference.push(["Sanitizer.allowAttribute","https://developer.mozilla.org/docs/Web/API/Sanitizer/allowAttribute","146","148","no","146","148","no"])
 reference.push(["Sanitizer.allowElement","https://developer.mozilla.org/docs/Web/API/Sanitizer/allowElement","146","148","no","146","148","no"])
 reference.push(["Sanitizer.allowProcessingInstruction","https://developer.mozilla.org/docs/Web/API/Sanitizer/allowProcessingInstruction","150","no","no","150","no","no"])
-reference.push(["Sanitizer.get","https://developer.mozilla.org/docs/Web/API/Sanitizer/get","146","148","no"])
+reference.push(["Sanitizer.get","https://developer.mozilla.org/docs/Web/API/Sanitizer/get","146","148","no","146","148","no"])
 reference.push(["Sanitizer.removeAttribute","https://developer.mozilla.org/docs/Web/API/Sanitizer/removeAttribute","146","148","no"])
 reference.push(["Sanitizer.removeElement","https://developer.mozilla.org/docs/Web/API/Sanitizer/removeElement","146","148","no"])
 reference.push(["Sanitizer.removeProcessingInstruction","https://developer.mozilla.org/docs/Web/API/Sanitizer/removeProcessingInstruction","150","no","no"])
