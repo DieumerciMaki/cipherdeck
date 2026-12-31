@@ -428,3 +428,4 @@ reference.push(["PushManager.getSubscription","https://developer.mozilla.org/doc
 reference.push(["PushManager.permissionState","https://developer.mozilla.org/docs/Web/API/PushManager/permissionState","44","44","16"])
 reference.push(["PushManager.subscribe","https://developer.mozilla.org/docs/Web/API/PushManager/subscribe","42","44","16"])
 reference.push(["PushManager.supportedContentEncodings_static","https://developer.mozilla.org/docs/Web/API/PushManager/supportedContentEncodings_static","60","134","16"])
+reference.push(["PushMessageData","https://developer.mozilla.org/docs/Web/API/PushMessageData","50","44","16"])
