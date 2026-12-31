@@ -399,7 +399,7 @@ reference.push(["Notification.body","https://developer.mozilla.org/docs/Web/API/
 reference.push(["Notification.click_event","https://developer.mozilla.org/docs/Web/API/Notification/click_event","20","22","7","42","22","16.4"])
 reference.push(["Notification.close","https://developer.mozilla.org/docs/Web/API/Notification/close","20","22","7","42","22","16.4"])
 reference.push(["Notification.close_event","https://developer.mozilla.org/docs/Web/API/Notification/close_event","20","22","7","42","22","16.4"])
-reference.push(["Notification.data","https://developer.mozilla.org/docs/Web/API/Notification/data","44","34","16"])
+reference.push(["Notification.data","https://developer.mozilla.org/docs/Web/API/Notification/data","44","34","16","44","34","16.4"])
 reference.push(["Notification.dir","https://developer.mozilla.org/docs/Web/API/Notification/dir","20","26","7"])
 reference.push(["Notification.error_event","https://developer.mozilla.org/docs/Web/API/Notification/error_event","20","22","7"])
 reference.push(["Notification.icon","https://developer.mozilla.org/docs/Web/API/Notification/icon","33","26","no"])
