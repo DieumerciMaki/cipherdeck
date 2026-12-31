@@ -221,7 +221,7 @@ reference.push(["PublicKeyCredential.parseCreationOptionsFromJSON_static","https
 reference.push(["PublicKeyCredential.parseRequestOptionsFromJSON_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/parseRequestOptionsFromJSON_static","129","119","18.4","129","119","18.4"])
 reference.push(["PublicKeyCredential.rawId","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/rawId","67","60","13","70","92","13"])
 reference.push(["PublicKeyCredential.response","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/response","67","60","13","70","92","13"])
-reference.push(["PublicKeyCredential.signalAllAcceptedCredentials_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/signalAllAcceptedCredentials_static","132","no","26"])
+reference.push(["PublicKeyCredential.signalAllAcceptedCredentials_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/signalAllAcceptedCredentials_static","132","no","26","132","no","26"])
 reference.push(["PublicKeyCredential.signalCurrentUserDetails_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/signalCurrentUserDetails_static","132","no","26"])
 reference.push(["PublicKeyCredential.signalUnknownCredential_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/signalUnknownCredential_static","132","no","26"])
 reference.push(["PublicKeyCredential.toJSON","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/toJSON","129","119","18.4"])
