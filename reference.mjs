@@ -25,7 +25,7 @@ reference.push(["Content-Encoding","https://developer.mozilla.org/docs/Web/HTTP/
 reference.push(["Content-Language","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Language","1","1","1","18","4","1"])
 reference.push(["Content-Length","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Length","1","1","1","18","4","1"])
 reference.push(["Content-Location","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Location","1","1","1","18","4","1"])
-reference.push(["Content-Range","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Range","1","1","1"])
+reference.push(["Content-Range","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Range","1","1","1","18","4","1"])
 reference.push(["Content-Security-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy","25","23","7"])
 reference.push(["Content-Security-Policy-Report-Only","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy-Report-Only","25","23","7"])
 reference.push(["Content-Type","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Type","1","1","1"])
