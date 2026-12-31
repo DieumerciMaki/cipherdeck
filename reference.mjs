@@ -461,3 +461,4 @@ reference.push(["Request.headers","https://developer.mozilla.org/docs/Web/API/Re
 reference.push(["Request.integrity","https://developer.mozilla.org/docs/Web/API/Request/integrity","46","51","10.1"])
 reference.push(["Request.isHistoryNavigation","https://developer.mozilla.org/docs/Web/API/Request/isHistoryNavigation","69","no","no"])
 reference.push(["Request.isReloadNavigation","https://developer.mozilla.org/docs/Web/API/Request/isReloadNavigation","150","no","no"])
+reference.push(["Request.json","https://developer.mozilla.org/docs/Web/API/Request/json","42","39","10.1"])
