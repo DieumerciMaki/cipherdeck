@@ -302,3 +302,4 @@ reference.push(["AbortSignal","https://developer.mozilla.org/docs/Web/API/AbortS
 reference.push(["AbortSignal.abort_event","https://developer.mozilla.org/docs/Web/API/AbortSignal/abort_event","66","57","11.1"])
 reference.push(["AbortSignal.abort_static","https://developer.mozilla.org/docs/Web/API/AbortSignal/abort_static","93","88","15"])
 reference.push(["AbortSignal.aborted","https://developer.mozilla.org/docs/Web/API/AbortSignal/aborted","66","57","11.1"])
+reference.push(["AbortSignal.any_static","https://developer.mozilla.org/docs/Web/API/AbortSignal/any_static","116","124","17.4"])
