@@ -37,7 +37,7 @@ reference.push(["Cross-Origin-Opener-Policy","https://developer.mozilla.org/docs
 reference.push(["Cross-Origin-Resource-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Cross-Origin-Resource-Policy","73","74","12","73","79","12"])
 reference.push(["Date","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Date","1","1","1","18","4","1"])
 reference.push(["Dictionary-ID","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Dictionary-ID","130","161","no","130","161","no"])
-reference.push(["Downlink","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Downlink","67","no","no"])
+reference.push(["Downlink","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Downlink","67","no","no","67","no","no"])
 reference.push(["ECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/ECT","67","no","no"])
 reference.push(["ETag","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/ETag","1","1","1"])
 reference.push(["Expires","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Expires","1","1","1"])
