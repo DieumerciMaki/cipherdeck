@@ -69,3 +69,4 @@ reference.push(["Referer","https://developer.mozilla.org/docs/Web/HTTP/Reference
 reference.push(["Referrer-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Referrer-Policy","56","50","11.1"])
 reference.push(["Refresh","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Refresh","1","1","1"])
 reference.push(["Reporting-Endpoints","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Reporting-Endpoints","96","130","16.4"])
+reference.push(["Retry-After","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Retry-After","24","no","no"])
