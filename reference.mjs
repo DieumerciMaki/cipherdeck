@@ -226,7 +226,7 @@ reference.push(["PublicKeyCredential.signalCurrentUserDetails_static","https://d
 reference.push(["PublicKeyCredential.signalUnknownCredential_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/signalUnknownCredential_static","132","no","26","132","no","26"])
 reference.push(["PublicKeyCredential.toJSON","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/toJSON","129","119","18.4","129","119","18.4"])
 reference.push(["ReportingObserver","https://developer.mozilla.org/docs/Web/API/ReportingObserver","69","149","16.4","69","149","16.4"])
-reference.push(["ReportingObserver.ReportingObserver","https://developer.mozilla.org/docs/Web/API/ReportingObserver/ReportingObserver","69","149","16.4"])
+reference.push(["ReportingObserver.ReportingObserver","https://developer.mozilla.org/docs/Web/API/ReportingObserver/ReportingObserver","69","149","16.4","69","149","16.4"])
 reference.push(["ReportingObserver.disconnect","https://developer.mozilla.org/docs/Web/API/ReportingObserver/disconnect","69","149","16.4"])
 reference.push(["ReportingObserver.observe","https://developer.mozilla.org/docs/Web/API/ReportingObserver/observe","69","149","16.4"])
 reference.push(["ReportingObserver.takeRecords","https://developer.mozilla.org/docs/Web/API/ReportingObserver/takeRecords","69","149","16.4"])
