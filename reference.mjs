@@ -356,7 +356,7 @@ reference.push(["FetchEvent.respondWith","https://developer.mozilla.org/docs/Web
 reference.push(["FetchEvent.resultingClientId","https://developer.mozilla.org/docs/Web/API/FetchEvent/resultingClientId","72","65","16","72","65","16"])
 reference.push(["FetchLaterResult","https://developer.mozilla.org/docs/Web/API/FetchLaterResult","135","no","preview","135","no","no"])
 reference.push(["FetchLaterResult.activated","https://developer.mozilla.org/docs/Web/API/FetchLaterResult/activated","135","no","preview","135","no","no"])
-reference.push(["Headers","https://developer.mozilla.org/docs/Web/API/Headers","42","39","10.1"])
+reference.push(["Headers","https://developer.mozilla.org/docs/Web/API/Headers","42","39","10.1","42","39","10.3"])
 reference.push(["Headers.Headers","https://developer.mozilla.org/docs/Web/API/Headers/Headers","42","39","10.1"])
 reference.push(["Headers.append","https://developer.mozilla.org/docs/Web/API/Headers/append","42","39","10.1"])
 reference.push(["Headers.delete","https://developer.mozilla.org/docs/Web/API/Headers/delete","42","39","10.1"])
