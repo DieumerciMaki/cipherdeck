@@ -56,7 +56,7 @@ reference.push(["Last-Modified","https://developer.mozilla.org/docs/Web/HTTP/Ref
 reference.push(["Link","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Link","103","120","17","103","120","17"])
 reference.push(["Location","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Location","1","1","1","18","4","1"])
 reference.push(["NEL","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/NEL","71","no","no","71","no","no"])
-reference.push(["No-Vary-Search","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/No-Vary-Search","141","154","no"])
+reference.push(["No-Vary-Search","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/No-Vary-Search","141","154","no","143","154","no"])
 reference.push(["Origin","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Origin","1","70","1"])
 reference.push(["Origin-Agent-Cluster","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Origin-Agent-Cluster","90","138","27.3"])
 reference.push(["Permissions-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy","85","no","no"])
