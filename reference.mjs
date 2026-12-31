@@ -366,7 +366,7 @@ reference.push(["Headers.get","https://developer.mozilla.org/docs/Web/API/Header
 reference.push(["Headers.getSetCookie","https://developer.mozilla.org/docs/Web/API/Headers/getSetCookie","113","112","17","113","112","17"])
 reference.push(["Headers.has","https://developer.mozilla.org/docs/Web/API/Headers/has","42","39","10.1","42","39","10.3"])
 reference.push(["Headers.keys","https://developer.mozilla.org/docs/Web/API/Headers/keys","42","44","10.1","42","44","10.3"])
-reference.push(["Headers.set","https://developer.mozilla.org/docs/Web/API/Headers/set","42","39","10.1"])
+reference.push(["Headers.set","https://developer.mozilla.org/docs/Web/API/Headers/set","42","39","10.1","42","39","10.3"])
 reference.push(["Headers.values","https://developer.mozilla.org/docs/Web/API/Headers/values","42","44","10.1"])
 reference.push(["Lock","https://developer.mozilla.org/docs/Web/API/Lock","69","96","15.4"])
 reference.push(["Lock.mode","https://developer.mozilla.org/docs/Web/API/Lock/mode","69","96","15.4"])
