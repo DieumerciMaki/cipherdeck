@@ -397,3 +397,4 @@ reference.push(["Notification.actions","https://developer.mozilla.org/docs/Web/A
 reference.push(["Notification.badge","https://developer.mozilla.org/docs/Web/API/Notification/badge","53","no","no"])
 reference.push(["Notification.body","https://developer.mozilla.org/docs/Web/API/Notification/body","33","26","11"])
 reference.push(["Notification.click_event","https://developer.mozilla.org/docs/Web/API/Notification/click_event","20","22","7"])
+reference.push(["Notification.close","https://developer.mozilla.org/docs/Web/API/Notification/close","20","22","7"])
