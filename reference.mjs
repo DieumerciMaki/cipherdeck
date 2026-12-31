@@ -309,3 +309,4 @@ reference.push(["AbortSignal.timeout_static","https://developer.mozilla.org/docs
 reference.push(["BroadcastChannel","https://developer.mozilla.org/docs/Web/API/BroadcastChannel","54","38","15.4"])
 reference.push(["BroadcastChannel.BroadcastChannel","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/BroadcastChannel","54","38","15.4"])
 reference.push(["BroadcastChannel.close","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/close","54","38","15.4"])
+reference.push(["BroadcastChannel.message_event","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/message_event","54","38","15.4"])
