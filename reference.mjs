@@ -358,3 +358,4 @@ reference.push(["FetchLaterResult","https://developer.mozilla.org/docs/Web/API/F
 reference.push(["FetchLaterResult.activated","https://developer.mozilla.org/docs/Web/API/FetchLaterResult/activated","135","no","preview"])
 reference.push(["Headers","https://developer.mozilla.org/docs/Web/API/Headers","42","39","10.1"])
 reference.push(["Headers.Headers","https://developer.mozilla.org/docs/Web/API/Headers/Headers","42","39","10.1"])
+reference.push(["Headers.append","https://developer.mozilla.org/docs/Web/API/Headers/append","42","39","10.1"])
