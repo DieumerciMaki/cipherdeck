@@ -202,7 +202,7 @@ reference.push(["OTPCredential","https://developer.mozilla.org/docs/Web/API/OTPC
 reference.push(["OTPCredential.code","https://developer.mozilla.org/docs/Web/API/OTPCredential/code","93","no","no","84","no","no"])
 reference.push(["PasswordCredential","https://developer.mozilla.org/docs/Web/API/PasswordCredential","51","no","no","51","no","no"])
 reference.push(["PasswordCredential.PasswordCredential","https://developer.mozilla.org/docs/Web/API/PasswordCredential/PasswordCredential","51","no","no","51","no","no"])
-reference.push(["PasswordCredential.iconURL","https://developer.mozilla.org/docs/Web/API/PasswordCredential/iconURL","51","no","no"])
+reference.push(["PasswordCredential.iconURL","https://developer.mozilla.org/docs/Web/API/PasswordCredential/iconURL","51","no","no","51","no","no"])
 reference.push(["PasswordCredential.name","https://developer.mozilla.org/docs/Web/API/PasswordCredential/name","51","no","no"])
 reference.push(["PasswordCredential.password","https://developer.mozilla.org/docs/Web/API/PasswordCredential/password","60","no","no"])
 reference.push(["PermissionStatus","https://developer.mozilla.org/docs/Web/API/PermissionStatus","43","46","16"])
