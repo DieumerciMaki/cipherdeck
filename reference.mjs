@@ -342,3 +342,4 @@ reference.push(["ClipboardEvent.ClipboardEvent","https://developer.mozilla.org/d
 reference.push(["ClipboardEvent.clipboardData","https://developer.mozilla.org/docs/Web/API/ClipboardEvent/clipboardData","41","22","10.1"])
 reference.push(["ClipboardItem","https://developer.mozilla.org/docs/Web/API/ClipboardItem","76","127","13.1"])
 reference.push(["ClipboardItem.ClipboardItem","https://developer.mozilla.org/docs/Web/API/ClipboardItem/ClipboardItem","133","127","13.1"])
+reference.push(["ClipboardItem.getType","https://developer.mozilla.org/docs/Web/API/ClipboardItem/getType","76","127","13.1"])
