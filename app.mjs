@@ -66,6 +66,7 @@ async function update() {
     text = input.value;
   drafts[current].text = text;
   $("#left").textContent = stats(text);
+  setOutputActions(false);
   try {
     const value = await transform(
       current,
@@ -76,14 +77,17 @@ async function update() {
     if (rev !== revision) return;
     output.value = value;
     $("#right").textContent = stats(value);
-  } catch {
+  } catch (error) {
+    if (rev !== revision) return;
     output.value = "";
-    $("#right").textContent = "Invalid input for this mode";
+    $("#right").textContent = error instanceof Error
+      ? error.message
+      : "Invalid input for this mode";
   }
-  $("#copy").disabled =
-    $("#save").disabled =
-    $("#swap").disabled =
-      !output.value;
+  setOutputActions(Boolean(output.value));
+}
+function setOutputActions(enabled) {
+  for (const id of ["copy", "save", "swap"]) $("#" + id).disabled = !enabled;
 }
 input.oninput = safe.onchange = update;
 $("#run").onclick = async () => {
@@ -114,19 +118,25 @@ $("#clear").onclick = () => {
   input.focus();
 };
 $("#paste").onclick = async () => {
+  const beforePaste = revision;
   try {
-    input.value = await navigator.clipboard.readText();
+    const text = await navigator.clipboard.readText();
+    if (revision !== beforePaste) return;
+    input.value = text;
     update();
   } catch {
+    if (revision !== beforePaste) return;
     input.focus();
     $("#left").textContent = "Paste with Ctrl+V or ⌘V";
   }
 };
 $("#copy").onclick = async () => {
+  const beforeCopy = revision;
   try {
     await navigator.clipboard.writeText(output.value);
-    $("#right").textContent = "Copied to clipboard";
+    if (revision === beforeCopy) $("#right").textContent = "Copied to clipboard";
   } catch {
+    if (revision !== beforeCopy) return;
     output.select();
     $("#right").textContent = "Copy with Ctrl+C or ⌘C";
   }
