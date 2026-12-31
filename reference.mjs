@@ -435,3 +435,4 @@ reference.push(["PushMessageData.bytes","https://developer.mozilla.org/docs/Web/
 reference.push(["PushMessageData.json","https://developer.mozilla.org/docs/Web/API/PushMessageData/json","50","44","16"])
 reference.push(["PushMessageData.text","https://developer.mozilla.org/docs/Web/API/PushMessageData/text","50","44","16"])
 reference.push(["PushSubscription","https://developer.mozilla.org/docs/Web/API/PushSubscription","42","44","16"])
+reference.push(["PushSubscription.endpoint","https://developer.mozilla.org/docs/Web/API/PushSubscription/endpoint","42","44","16"])
