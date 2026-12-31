@@ -131,3 +131,4 @@ reference.push(["WWW-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/
 reference.push(["X-Content-Type-Options","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-Content-Type-Options","64","50","11"])
 reference.push(["X-DNS-Prefetch-Control","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-DNS-Prefetch-Control","1","2","no"])
 reference.push(["X-Frame-Options","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-Frame-Options","4","4","4"])
+reference.push(["CONNECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/CONNECT","1","1","1"])
