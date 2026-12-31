@@ -229,3 +229,4 @@ reference.push(["ReportingObserver","https://developer.mozilla.org/docs/Web/API/
 reference.push(["ReportingObserver.ReportingObserver","https://developer.mozilla.org/docs/Web/API/ReportingObserver/ReportingObserver","69","149","16.4"])
 reference.push(["ReportingObserver.disconnect","https://developer.mozilla.org/docs/Web/API/ReportingObserver/disconnect","69","149","16.4"])
 reference.push(["ReportingObserver.observe","https://developer.mozilla.org/docs/Web/API/ReportingObserver/observe","69","149","16.4"])
+reference.push(["ReportingObserver.takeRecords","https://developer.mozilla.org/docs/Web/API/ReportingObserver/takeRecords","69","149","16.4"])
