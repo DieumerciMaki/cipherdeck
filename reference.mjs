@@ -16,7 +16,7 @@ reference.push(["Activate-Storage-Access","https://developer.mozilla.org/docs/We
 reference.push(["Age","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Age","1","1","1","18","4","1"])
 reference.push(["Alt-Svc","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Alt-Svc","52","38","17","52","38","17"])
 reference.push(["Authorization","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Authorization","1","1","1","18","4","1"])
-reference.push(["Available-Dictionary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Available-Dictionary","130","161","no"])
+reference.push(["Available-Dictionary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Available-Dictionary","130","161","no","130","161","no"])
 reference.push(["Cache-Control","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Cache-Control","1","1","1"])
 reference.push(["Clear-Site-Data","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data","61","63","17"])
 reference.push(["Connection","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Connection","1","1","1"])
