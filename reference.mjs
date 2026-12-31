@@ -61,3 +61,4 @@ reference.push(["Origin","https://developer.mozilla.org/docs/Web/HTTP/Reference/
 reference.push(["Origin-Agent-Cluster","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Origin-Agent-Cluster","90","138","27.3"])
 reference.push(["Permissions-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy","85","no","no"])
 reference.push(["Permissions-Policy-Report-Only","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy-Report-Only","120","no","no"])
+reference.push(["Priority","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Priority","124","128","no"])
