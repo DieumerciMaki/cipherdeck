@@ -206,3 +206,4 @@ reference.push(["PasswordCredential.iconURL","https://developer.mozilla.org/docs
 reference.push(["PasswordCredential.name","https://developer.mozilla.org/docs/Web/API/PasswordCredential/name","51","no","no"])
 reference.push(["PasswordCredential.password","https://developer.mozilla.org/docs/Web/API/PasswordCredential/password","60","no","no"])
 reference.push(["PermissionStatus","https://developer.mozilla.org/docs/Web/API/PermissionStatus","43","46","16"])
+reference.push(["PermissionStatus.change_event","https://developer.mozilla.org/docs/Web/API/PermissionStatus/change_event","43","46","16.4 (partial)"])
