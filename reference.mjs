@@ -245,7 +245,7 @@ reference.push(["Sanitizer.setComments","https://developer.mozilla.org/docs/Web/
 reference.push(["Sanitizer.setDataAttributes","https://developer.mozilla.org/docs/Web/API/Sanitizer/setDataAttributes","146","148","no","146","148","no"])
 reference.push(["SecurityPolicyViolationEvent","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent","41","63","10","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.SecurityPolicyViolationEvent","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/SecurityPolicyViolationEvent","41","63","10","41","63","10"])
-reference.push(["SecurityPolicyViolationEvent.blockedURI","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/blockedURI","41","63","10"])
+reference.push(["SecurityPolicyViolationEvent.blockedURI","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/blockedURI","41","63","10","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.columnNumber","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/columnNumber","41","63","10"])
 reference.push(["SecurityPolicyViolationEvent.disposition","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/disposition","56","63","15"])
 reference.push(["SecurityPolicyViolationEvent.documentURI","https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/documentURI","41","63","10"])
