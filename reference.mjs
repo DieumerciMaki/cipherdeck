@@ -136,3 +136,4 @@ reference.push(["DELETE","https://developer.mozilla.org/docs/Web/HTTP/Reference/
 reference.push(["GET","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/GET","1","1","1"])
 reference.push(["HEAD","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/HEAD","1","1","1"])
 reference.push(["OPTIONS","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/OPTIONS","1","1","1"])
+reference.push(["POST","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/POST","1","1","1"])
