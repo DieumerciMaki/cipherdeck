@@ -279,7 +279,7 @@ reference.push(["TrustedScript.toString","https://developer.mozilla.org/docs/Web
 reference.push(["TrustedScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedScriptURL","83","148","26","83","148","26"])
 reference.push(["TrustedScriptURL.toJSON","https://developer.mozilla.org/docs/Web/API/TrustedScriptURL/toJSON","90","148","26","90","148","26"])
 reference.push(["TrustedScriptURL.toString","https://developer.mozilla.org/docs/Web/API/TrustedScriptURL/toString","83","148","26","83","148","26"])
-reference.push(["TrustedTypePolicy","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy","83","148","26"])
+reference.push(["TrustedTypePolicy","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy","83","148","26","83","148","26"])
 reference.push(["TrustedTypePolicy.createHTML","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createHTML","83","148","26"])
 reference.push(["TrustedTypePolicy.createScript","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScript","83","148","26"])
 reference.push(["TrustedTypePolicy.createScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScriptURL","83","148","26"])
