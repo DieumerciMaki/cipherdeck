@@ -100,3 +100,4 @@ reference.push(["Sec-Private-State-Token-Crypto-Version","https://developer.mozi
 reference.push(["Sec-Private-State-Token-Lifetime","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Private-State-Token-Lifetime","117","no","no"])
 reference.push(["Sec-Purpose","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Purpose","110","115","check MDN"])
 reference.push(["Sec-Redemption-Record","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Redemption-Record","117","no","no"])
+reference.push(["Sec-Speculation-Tags","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Speculation-Tags","136","no","27.3"])
