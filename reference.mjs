@@ -300,7 +300,7 @@ reference.push(["AbortController.abort","https://developer.mozilla.org/docs/Web/
 reference.push(["AbortController.signal","https://developer.mozilla.org/docs/Web/API/AbortController/signal","66","57","12.1","66","57","12.2"])
 reference.push(["AbortSignal","https://developer.mozilla.org/docs/Web/API/AbortSignal","66","57","11.1","66","57","11.3"])
 reference.push(["AbortSignal.abort_event","https://developer.mozilla.org/docs/Web/API/AbortSignal/abort_event","66","57","11.1","66","57","11.3"])
-reference.push(["AbortSignal.abort_static","https://developer.mozilla.org/docs/Web/API/AbortSignal/abort_static","93","88","15"])
+reference.push(["AbortSignal.abort_static","https://developer.mozilla.org/docs/Web/API/AbortSignal/abort_static","93","88","15","93","88","15"])
 reference.push(["AbortSignal.aborted","https://developer.mozilla.org/docs/Web/API/AbortSignal/aborted","66","57","11.1"])
 reference.push(["AbortSignal.any_static","https://developer.mozilla.org/docs/Web/API/AbortSignal/any_static","116","124","17.4"])
 reference.push(["AbortSignal.reason","https://developer.mozilla.org/docs/Web/API/AbortSignal/reason","98","97","15.4"])
