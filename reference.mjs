@@ -304,7 +304,7 @@ reference.push(["AbortSignal.abort_static","https://developer.mozilla.org/docs/W
 reference.push(["AbortSignal.aborted","https://developer.mozilla.org/docs/Web/API/AbortSignal/aborted","66","57","11.1","66","57","11.3"])
 reference.push(["AbortSignal.any_static","https://developer.mozilla.org/docs/Web/API/AbortSignal/any_static","116","124","17.4","116","124","17.4"])
 reference.push(["AbortSignal.reason","https://developer.mozilla.org/docs/Web/API/AbortSignal/reason","98","97","15.4","98","97","15.4"])
-reference.push(["AbortSignal.throwIfAborted","https://developer.mozilla.org/docs/Web/API/AbortSignal/throwIfAborted","100","97","15.4"])
+reference.push(["AbortSignal.throwIfAborted","https://developer.mozilla.org/docs/Web/API/AbortSignal/throwIfAborted","100","97","15.4","100","97","15.4"])
 reference.push(["AbortSignal.timeout_static","https://developer.mozilla.org/docs/Web/API/AbortSignal/timeout_static","124","100","16"])
 reference.push(["BroadcastChannel","https://developer.mozilla.org/docs/Web/API/BroadcastChannel","54","38","15.4"])
 reference.push(["BroadcastChannel.BroadcastChannel","https://developer.mozilla.org/docs/Web/API/BroadcastChannel/BroadcastChannel","54","38","15.4"])
