@@ -95,7 +95,7 @@ reference.push(["Sec-Fetch-Site","https://developer.mozilla.org/docs/Web/HTTP/Re
 reference.push(["Sec-Fetch-Storage-Access","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Storage-Access","133","147","no","133","147","no"])
 reference.push(["Sec-Fetch-User","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-User","76","90","no","76","90","no"])
 reference.push(["Sec-GPC","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-GPC","159","120","27.3","159","122","27.3"])
-reference.push(["Sec-Private-State-Token","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Private-State-Token","117","no","no"])
+reference.push(["Sec-Private-State-Token","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Private-State-Token","117","no","no","117","no","no"])
 reference.push(["Sec-Private-State-Token-Crypto-Version","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Private-State-Token-Crypto-Version","117","no","no"])
 reference.push(["Sec-Private-State-Token-Lifetime","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Private-State-Token-Lifetime","117","no","no"])
 reference.push(["Sec-Purpose","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Purpose","110","115","check MDN"])
