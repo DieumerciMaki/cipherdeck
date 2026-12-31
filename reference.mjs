@@ -446,7 +446,7 @@ reference.push(["PushSubscriptionOptions.applicationServerKey","https://develope
 reference.push(["PushSubscriptionOptions.userVisibleOnly","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions/userVisibleOnly","54","no","16","54","no","16.4"])
 reference.push(["Request","https://developer.mozilla.org/docs/Web/API/Request","42","39","10.1","42","39","10.3"])
 reference.push(["Request.Request","https://developer.mozilla.org/docs/Web/API/Request/Request","40","39","10.1","40","39","10.3"])
-reference.push(["Request.arrayBuffer","https://developer.mozilla.org/docs/Web/API/Request/arrayBuffer","42","39","10.1"])
+reference.push(["Request.arrayBuffer","https://developer.mozilla.org/docs/Web/API/Request/arrayBuffer","42","39","10.1","42","39","10.3"])
 reference.push(["Request.blob","https://developer.mozilla.org/docs/Web/API/Request/blob","42","39","10.1"])
 reference.push(["Request.body","https://developer.mozilla.org/docs/Web/API/Request/body","105","162","11.1"])
 reference.push(["Request.bodyUsed","https://developer.mozilla.org/docs/Web/API/Request/bodyUsed","42","39","10.1"])
