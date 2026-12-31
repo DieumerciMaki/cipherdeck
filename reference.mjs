@@ -58,3 +58,4 @@ reference.push(["Location","https://developer.mozilla.org/docs/Web/HTTP/Referenc
 reference.push(["NEL","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/NEL","71","no","no"])
 reference.push(["No-Vary-Search","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/No-Vary-Search","141","154","no"])
 reference.push(["Origin","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Origin","1","70","1"])
+reference.push(["Origin-Agent-Cluster","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Origin-Agent-Cluster","90","138","27.3"])
