@@ -215,3 +215,4 @@ reference.push(["PublicKeyCredential","https://developer.mozilla.org/docs/Web/AP
 reference.push(["PublicKeyCredential.authenticatorAttachment","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/authenticatorAttachment","98","120","15.5"])
 reference.push(["PublicKeyCredential.getClientCapabilities_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/getClientCapabilities_static","133","135","17.4"])
 reference.push(["PublicKeyCredential.getClientExtensionResults","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/getClientExtensionResults","67","60","13"])
+reference.push(["PublicKeyCredential.isConditionalMediationAvailable_static","https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/isConditionalMediationAvailable_static","108","119","16"])
