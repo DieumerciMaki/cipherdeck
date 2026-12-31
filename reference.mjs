@@ -316,3 +316,4 @@ reference.push(["BroadcastChannel.postMessage","https://developer.mozilla.org/do
 reference.push(["Cache","https://developer.mozilla.org/docs/Web/API/Cache","40","41","11.1"])
 reference.push(["Cache.add","https://developer.mozilla.org/docs/Web/API/Cache/add","44","41","11.1"])
 reference.push(["Cache.addAll","https://developer.mozilla.org/docs/Web/API/Cache/addAll","46","41","11.1"])
+reference.push(["Cache.delete","https://developer.mozilla.org/docs/Web/API/Cache/delete","43","41","11.1"])
