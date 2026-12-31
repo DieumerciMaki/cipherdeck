@@ -387,3 +387,4 @@ reference.push(["MessageEvent.ports","https://developer.mozilla.org/docs/Web/API
 reference.push(["MessageEvent.source","https://developer.mozilla.org/docs/Web/API/MessageEvent/source","2","3","4"])
 reference.push(["MessagePort","https://developer.mozilla.org/docs/Web/API/MessagePort","2","41","5"])
 reference.push(["MessagePort.close","https://developer.mozilla.org/docs/Web/API/MessagePort/close","2","41","5"])
+reference.push(["MessagePort.message_event","https://developer.mozilla.org/docs/Web/API/MessagePort/message_event","2","41","5"])
