@@ -120,3 +120,4 @@ reference.push(["Supports-Loading-Mode","https://developer.mozilla.org/docs/Web/
 reference.push(["TE","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/TE","1","1","1"])
 reference.push(["Timing-Allow-Origin","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Timing-Allow-Origin","54","45","11"])
 reference.push(["Trailer","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Trailer","no","71 (partial)","no"])
+reference.push(["Transfer-Encoding","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Transfer-Encoding","1","1","1"])
