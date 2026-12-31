@@ -405,7 +405,7 @@ reference.push(["Notification.error_event","https://developer.mozilla.org/docs/W
 reference.push(["Notification.icon","https://developer.mozilla.org/docs/Web/API/Notification/icon","33","26","no","42","26","no"])
 reference.push(["Notification.image","https://developer.mozilla.org/docs/Web/API/Notification/image","56","no","no","56","no","no"])
 reference.push(["Notification.lang","https://developer.mozilla.org/docs/Web/API/Notification/lang","33","26","11","42","26","16.4"])
-reference.push(["Notification.maxActions_static","https://developer.mozilla.org/docs/Web/API/Notification/maxActions_static","48","152","no"])
+reference.push(["Notification.maxActions_static","https://developer.mozilla.org/docs/Web/API/Notification/maxActions_static","48","152","no","48","152","no"])
 reference.push(["Notification.navigate","https://developer.mozilla.org/docs/Web/API/Notification/navigate","no","158","18.5"])
 reference.push(["Notification.permission_static","https://developer.mozilla.org/docs/Web/API/Notification/permission_static","32","22","7"])
 reference.push(["Notification.renotify","https://developer.mozilla.org/docs/Web/API/Notification/renotify","50","no","no"])
