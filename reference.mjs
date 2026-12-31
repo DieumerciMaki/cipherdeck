@@ -328,3 +328,4 @@ reference.push(["CacheStorage.keys","https://developer.mozilla.org/docs/Web/API/
 reference.push(["CacheStorage.match","https://developer.mozilla.org/docs/Web/API/CacheStorage/match","54","41","11.1"])
 reference.push(["CacheStorage.open","https://developer.mozilla.org/docs/Web/API/CacheStorage/open","40","41","11.1"])
 reference.push(["Clipboard","https://developer.mozilla.org/docs/Web/API/Clipboard","66","63","13.1"])
+reference.push(["Clipboard.clipboardchange_event","https://developer.mozilla.org/docs/Web/API/Clipboard/clipboardchange_event","144","no","no"])
