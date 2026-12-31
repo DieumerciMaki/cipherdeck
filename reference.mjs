@@ -32,3 +32,4 @@ reference.push(["Content-Type","https://developer.mozilla.org/docs/Web/HTTP/Refe
 reference.push(["Cookie","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Cookie","1","1","1"])
 reference.push(["Critical-CH","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Critical-CH","91","no","no"])
 reference.push(["Cross-Origin-Embedder-Policy","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy","83","79","15.2"])
+reference.push(["Cross-Origin-Embedder-Policy-Report-Only","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy-Report-Only","83","no","16.4"])
