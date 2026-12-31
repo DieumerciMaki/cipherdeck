@@ -79,7 +79,13 @@ $('#save').onclick=()=>{
  link.download='cipherdeck.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
 }
 $('#menu').onclick=$('#shade').onclick=()=>document.body.classList.toggle('open')
+const notice=document.createElement('p')
+notice.className='notice'
+notice.textContent='Desktop support · MDN data 8.1.14 · Open a feature for details and limitations.'
+modal.insertBefore(notice,$('#results'))
 function search(guide){
+ notice.hidden=!guide
+ document.body.classList.remove('open')
  modal.showModal();query.value='';query.placeholder=guide?'Search HTTP headers and Web APIs':'Find a tool'
  query.oninput=()=>{
   const list=$('#results'),term=query.value.toLowerCase()
@@ -98,7 +104,7 @@ function search(guide){
   })
   if(!list.childElementCount) list.textContent='No matches'
  }
- query.oninput();query.focus()
+ query.oninput();query.focus();document.querySelector("#results").scrollTop=0
 }
 $('#search').onclick=()=>search(false)
 $('#guide').onclick=()=>search(true)
@@ -110,3 +116,5 @@ document.onkeydown=e=>{
 }
 select(0)
 new ResizeObserver(()=>draw($('canvas'))).observe($('.hero'))
+
+

@@ -15,3 +15,7 @@ dialog{width:min(610px,94%);padding:0;color:white}dialog::backdrop{background:#0
 #menu,#shade,[hidden]{display:none!important}
 @media(max-width:950px){aside{display:none}main{margin:0}#menu,body.open aside{display:flex!important}body.open #shade{display:block!important;position:fixed;inset:0;background:#0009;z-index:3}}
 @media(max-width:670px){.panels{grid-template-columns:1fr;gap:18px}#swap{transform:translate(-50%,-50%) rotate(90deg)}.hero{padding:32px 0}p{max-width:85%;font-size:13px}canvas{opacity:.5;mask-image:linear-gradient(90deg,transparent 40%,black)}textarea{height:132px;padding:16px;font-size:14px}.actions{flex-wrap:wrap}.actions span{width:100%}.head{height:46px}footer{min-height:37px;padding:11px 16px}small{font-size:10px}header>i,header span{display:none}#modes button{padding:9px 12px}header{height:54px}.head{padding-left:15px}}
+.notice{max-width:none;font-size:12px;padding:15px 18px 0;color:#b9c1cc}
+#results a{overflow-wrap:anywhere}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:670px){h1{font-size:clamp(27px,8vw,40px)}#modes button{padding:9px 10px}.hero canvas{opacity:.32}}
