@@ -413,3 +413,4 @@ reference.push(["Notification.requestPermission_static","https://developer.mozil
 reference.push(["Notification.requireInteraction","https://developer.mozilla.org/docs/Web/API/Notification/requireInteraction","47","117 (partial)","no"])
 reference.push(["Notification.show_event","https://developer.mozilla.org/docs/Web/API/Notification/show_event","20","22","7"])
 reference.push(["Notification.silent","https://developer.mozilla.org/docs/Web/API/Notification/silent","43","132","16.6"])
+reference.push(["Notification.tag","https://developer.mozilla.org/docs/Web/API/Notification/tag","20","26","no"])
