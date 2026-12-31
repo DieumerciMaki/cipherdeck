@@ -170,3 +170,4 @@ reference.push(["Credential.isConditionalMediationAvailable_static","https://dev
 reference.push(["Credential.type","https://developer.mozilla.org/docs/Web/API/Credential/type","51","60","13"])
 reference.push(["CredentialsContainer","https://developer.mozilla.org/docs/Web/API/CredentialsContainer","51","60","13"])
 reference.push(["CredentialsContainer.create","https://developer.mozilla.org/docs/Web/API/CredentialsContainer/create","60","60","13"])
+reference.push(["CredentialsContainer.get","https://developer.mozilla.org/docs/Web/API/CredentialsContainer/get","51","60","13"])
