@@ -298,3 +298,4 @@ reference.push(["AbortController","https://developer.mozilla.org/docs/Web/API/Ab
 reference.push(["AbortController.AbortController","https://developer.mozilla.org/docs/Web/API/AbortController/AbortController","66","57","12.1"])
 reference.push(["AbortController.abort","https://developer.mozilla.org/docs/Web/API/AbortController/abort","66","57","12.1"])
 reference.push(["AbortController.signal","https://developer.mozilla.org/docs/Web/API/AbortController/signal","66","57","12.1"])
+reference.push(["AbortSignal","https://developer.mozilla.org/docs/Web/API/AbortSignal","66","57","11.1"])
