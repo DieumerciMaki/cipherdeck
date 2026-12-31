@@ -193,3 +193,4 @@ reference.push(["IdentityCredential.isAutoSelected","https://developer.mozilla.o
 reference.push(["IdentityCredential.token","https://developer.mozilla.org/docs/Web/API/IdentityCredential/token","108","no","no"])
 reference.push(["IdentityCredentialError","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError","120","no","no"])
 reference.push(["IdentityCredentialError.IdentityCredentialError","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/IdentityCredentialError","120","no","no"])
+reference.push(["IdentityCredentialError.error","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/error","144","no","no"])
