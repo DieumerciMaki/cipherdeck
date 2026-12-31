@@ -444,3 +444,4 @@ reference.push(["PushSubscription.unsubscribe","https://developer.mozilla.org/do
 reference.push(["PushSubscriptionOptions","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions","54","44","16"])
 reference.push(["PushSubscriptionOptions.applicationServerKey","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions/applicationServerKey","54","44","16"])
 reference.push(["PushSubscriptionOptions.userVisibleOnly","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions/userVisibleOnly","54","no","16"])
+reference.push(["Request","https://developer.mozilla.org/docs/Web/API/Request","42","39","10.1"])
