@@ -38,3 +38,4 @@ reference.push(["Cross-Origin-Resource-Policy","https://developer.mozilla.org/do
 reference.push(["Date","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Date","1","1","1"])
 reference.push(["Dictionary-ID","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Dictionary-ID","130","161","no"])
 reference.push(["Downlink","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Downlink","67","no","no"])
+reference.push(["ECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/ECT","67","no","no"])
