@@ -320,3 +320,4 @@ reference.push(["Cache.delete","https://developer.mozilla.org/docs/Web/API/Cache
 reference.push(["Cache.keys","https://developer.mozilla.org/docs/Web/API/Cache/keys","43","41","11.1"])
 reference.push(["Cache.match","https://developer.mozilla.org/docs/Web/API/Cache/match","43","41","11.1"])
 reference.push(["Cache.matchAll","https://developer.mozilla.org/docs/Web/API/Cache/matchAll","47","41","11.1"])
+reference.push(["Cache.put","https://developer.mozilla.org/docs/Web/API/Cache/put","43","41","11.1"])
