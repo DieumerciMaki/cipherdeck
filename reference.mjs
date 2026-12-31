@@ -125,3 +125,4 @@ reference.push(["Upgrade","https://developer.mozilla.org/docs/Web/HTTP/Reference
 reference.push(["Upgrade-Insecure-Requests","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Upgrade-Insecure-Requests","44","48","10.1"])
 reference.push(["Use-As-Dictionary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Use-As-Dictionary","130","161","no"])
 reference.push(["User-Agent","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/User-Agent","1","1","1"])
+reference.push(["Vary","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Vary","1","1","1"])
