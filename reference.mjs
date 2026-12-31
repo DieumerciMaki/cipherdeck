@@ -56,3 +56,4 @@ reference.push(["Last-Modified","https://developer.mozilla.org/docs/Web/HTTP/Ref
 reference.push(["Link","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Link","103","120","17"])
 reference.push(["Location","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Location","1","1","1"])
 reference.push(["NEL","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/NEL","71","no","no"])
+reference.push(["No-Vary-Search","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/No-Vary-Search","141","154","no"])
