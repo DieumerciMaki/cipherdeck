@@ -431,3 +431,4 @@ reference.push(["PushManager.supportedContentEncodings_static","https://develope
 reference.push(["PushMessageData","https://developer.mozilla.org/docs/Web/API/PushMessageData","50","44","16"])
 reference.push(["PushMessageData.arrayBuffer","https://developer.mozilla.org/docs/Web/API/PushMessageData/arrayBuffer","50","44","16"])
 reference.push(["PushMessageData.blob","https://developer.mozilla.org/docs/Web/API/PushMessageData/blob","50","44","16"])
+reference.push(["PushMessageData.bytes","https://developer.mozilla.org/docs/Web/API/PushMessageData/bytes","132","128","18"])
