@@ -420,7 +420,7 @@ reference.push(["NotificationEvent","https://developer.mozilla.org/docs/Web/API/
 reference.push(["NotificationEvent.NotificationEvent","https://developer.mozilla.org/docs/Web/API/NotificationEvent/NotificationEvent","42","44","16","42","44","16.4"])
 reference.push(["NotificationEvent.action","https://developer.mozilla.org/docs/Web/API/NotificationEvent/action","48","152","no","48","152","no"])
 reference.push(["NotificationEvent.notification","https://developer.mozilla.org/docs/Web/API/NotificationEvent/notification","42","44","no","42","44","no"])
-reference.push(["PushEvent","https://developer.mozilla.org/docs/Web/API/PushEvent","42","44","16"])
+reference.push(["PushEvent","https://developer.mozilla.org/docs/Web/API/PushEvent","42","44","16","42","48","16.4"])
 reference.push(["PushEvent.PushEvent","https://developer.mozilla.org/docs/Web/API/PushEvent/PushEvent","42","44","16"])
 reference.push(["PushEvent.data","https://developer.mozilla.org/docs/Web/API/PushEvent/data","50","44","16"])
 reference.push(["PushManager","https://developer.mozilla.org/docs/Web/API/PushManager","42","44","16"])
