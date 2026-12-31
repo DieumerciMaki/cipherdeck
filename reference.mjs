@@ -446,3 +446,4 @@ reference.push(["PushSubscriptionOptions.applicationServerKey","https://develope
 reference.push(["PushSubscriptionOptions.userVisibleOnly","https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions/userVisibleOnly","54","no","16"])
 reference.push(["Request","https://developer.mozilla.org/docs/Web/API/Request","42","39","10.1"])
 reference.push(["Request.Request","https://developer.mozilla.org/docs/Web/API/Request/Request","40","39","10.1"])
+reference.push(["Request.arrayBuffer","https://developer.mozilla.org/docs/Web/API/Request/arrayBuffer","42","39","10.1"])
