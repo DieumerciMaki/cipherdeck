@@ -54,3 +54,4 @@ reference.push(["Integrity-Policy-Report-Only","https://developer.mozilla.org/do
 reference.push(["Keep-Alive","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Keep-Alive","1","1","1"])
 reference.push(["Last-Modified","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Last-Modified","1","1","1"])
 reference.push(["Link","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Link","103","120","17"])
+reference.push(["Location","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Location","1","1","1"])
