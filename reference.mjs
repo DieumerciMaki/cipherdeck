@@ -133,3 +133,4 @@ reference.push(["X-DNS-Prefetch-Control","https://developer.mozilla.org/docs/Web
 reference.push(["X-Frame-Options","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/X-Frame-Options","4","4","4"])
 reference.push(["CONNECT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/CONNECT","1","1","1"])
 reference.push(["DELETE","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/DELETE","1","1","1"])
+reference.push(["GET","https://developer.mozilla.org/docs/Web/HTTP/Reference/Methods/GET","1","1","1"])
