@@ -459,3 +459,4 @@ reference.push(["Request.duplex","https://developer.mozilla.org/docs/Web/API/Req
 reference.push(["Request.formData","https://developer.mozilla.org/docs/Web/API/Request/formData","60 (partial)","39","14.1"])
 reference.push(["Request.headers","https://developer.mozilla.org/docs/Web/API/Request/headers","40","39","10.1"])
 reference.push(["Request.integrity","https://developer.mozilla.org/docs/Web/API/Request/integrity","46","51","10.1"])
+reference.push(["Request.isHistoryNavigation","https://developer.mozilla.org/docs/Web/API/Request/isHistoryNavigation","69","no","no"])
