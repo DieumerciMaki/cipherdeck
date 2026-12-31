@@ -65,3 +65,4 @@ reference.push(["Priority","https://developer.mozilla.org/docs/Web/HTTP/Referenc
 reference.push(["Proxy-Authenticate","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Proxy-Authenticate","1","1","1"])
 reference.push(["RTT","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/RTT","67","no","no"])
 reference.push(["Range","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Range","1","1","1"])
+reference.push(["Referer","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Referer","1","1","1"])
