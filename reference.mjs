@@ -352,3 +352,4 @@ reference.push(["FetchEvent.clientId","https://developer.mozilla.org/docs/Web/AP
 reference.push(["FetchEvent.handled","https://developer.mozilla.org/docs/Web/API/FetchEvent/handled","86","84","16"])
 reference.push(["FetchEvent.preloadResponse","https://developer.mozilla.org/docs/Web/API/FetchEvent/preloadResponse","59","99","15.4"])
 reference.push(["FetchEvent.request","https://developer.mozilla.org/docs/Web/API/FetchEvent/request","40","44","11.1"])
+reference.push(["FetchEvent.respondWith","https://developer.mozilla.org/docs/Web/API/FetchEvent/respondWith","42","44","11.1"])
