@@ -158,3 +158,4 @@ reference.push(["CookieStore","https://developer.mozilla.org/docs/Web/API/Cookie
 reference.push(["CookieStore.change_event","https://developer.mozilla.org/docs/Web/API/CookieStore/change_event","87","140","18.4"])
 reference.push(["CookieStore.delete","https://developer.mozilla.org/docs/Web/API/CookieStore/delete","87","140","18.4"])
 reference.push(["CookieStore.get","https://developer.mozilla.org/docs/Web/API/CookieStore/get","87","140","18.4"])
+reference.push(["CookieStore.getAll","https://developer.mozilla.org/docs/Web/API/CookieStore/getAll","87","140","18.4"])
