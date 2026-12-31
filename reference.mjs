@@ -428,7 +428,7 @@ reference.push(["PushManager.getSubscription","https://developer.mozilla.org/doc
 reference.push(["PushManager.permissionState","https://developer.mozilla.org/docs/Web/API/PushManager/permissionState","44","44","16","44","48","16.4"])
 reference.push(["PushManager.subscribe","https://developer.mozilla.org/docs/Web/API/PushManager/subscribe","42","44","16","42","48","16.4"])
 reference.push(["PushManager.supportedContentEncodings_static","https://developer.mozilla.org/docs/Web/API/PushManager/supportedContentEncodings_static","60","134","16","60","134","16.4"])
-reference.push(["PushMessageData","https://developer.mozilla.org/docs/Web/API/PushMessageData","50","44","16"])
+reference.push(["PushMessageData","https://developer.mozilla.org/docs/Web/API/PushMessageData","50","44","16","50","48","16.4"])
 reference.push(["PushMessageData.arrayBuffer","https://developer.mozilla.org/docs/Web/API/PushMessageData/arrayBuffer","50","44","16"])
 reference.push(["PushMessageData.blob","https://developer.mozilla.org/docs/Web/API/PushMessageData/blob","50","44","16"])
 reference.push(["PushMessageData.bytes","https://developer.mozilla.org/docs/Web/API/PushMessageData/bytes","132","128","18"])
