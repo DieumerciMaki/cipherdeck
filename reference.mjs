@@ -467,7 +467,7 @@ reference.push(["Request.method","https://developer.mozilla.org/docs/Web/API/Req
 reference.push(["Request.mode","https://developer.mozilla.org/docs/Web/API/Request/mode","40","39","10.1","40","39","10.3"])
 reference.push(["Request.redirect","https://developer.mozilla.org/docs/Web/API/Request/redirect","46","43","10.1","46","43","10.3"])
 reference.push(["Request.referrer","https://developer.mozilla.org/docs/Web/API/Request/referrer","40","39","10.1","40","39","10.3"])
-reference.push(["Request.referrerPolicy","https://developer.mozilla.org/docs/Web/API/Request/referrerPolicy","52","47","10.1"])
+reference.push(["Request.referrerPolicy","https://developer.mozilla.org/docs/Web/API/Request/referrerPolicy","52","47","10.1","52","47","10.3"])
 reference.push(["Request.signal","https://developer.mozilla.org/docs/Web/API/Request/signal","66","57","12.1"])
 reference.push(["Request.targetAddressSpace","https://developer.mozilla.org/docs/Web/API/Request/targetAddressSpace","142","no","no"])
 reference.push(["Request.text","https://developer.mozilla.org/docs/Web/API/Request/text","42","39","10.1"])
