@@ -76,3 +76,4 @@ reference.push(["Sec-CH-Device-Memory","https://developer.mozilla.org/docs/Web/H
 reference.push(["Sec-CH-Prefers-Color-Scheme","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-Prefers-Color-Scheme","93","no","no"])
 reference.push(["Sec-CH-Prefers-Reduced-Motion","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-Prefers-Reduced-Motion","108","no","no"])
 reference.push(["Sec-CH-Prefers-Reduced-Transparency","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-Prefers-Reduced-Transparency","119","no","no"])
+reference.push(["Sec-CH-UA","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA","89","no","no"])
