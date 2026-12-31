@@ -294,3 +294,4 @@ reference.push(["TrustedTypePolicyFactory.getPropertyType","https://developer.mo
 reference.push(["TrustedTypePolicyFactory.isHTML","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isHTML","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.isScript","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isScript","83","148","26"])
 reference.push(["TrustedTypePolicyFactory.isScriptURL","https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isScriptURL","83","148","26"])
+reference.push(["AbortController","https://developer.mozilla.org/docs/Web/API/AbortController","66","57","12.1"])
