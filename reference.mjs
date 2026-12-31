@@ -200,3 +200,4 @@ reference.push(["IdentityProvider.close_static","https://developer.mozilla.org/d
 reference.push(["IdentityProvider.getUserInfo_static","https://developer.mozilla.org/docs/Web/API/IdentityProvider/getUserInfo_static","116","no","no"])
 reference.push(["OTPCredential","https://developer.mozilla.org/docs/Web/API/OTPCredential","93","no","no"])
 reference.push(["OTPCredential.code","https://developer.mozilla.org/docs/Web/API/OTPCredential/code","93","no","no"])
+reference.push(["PasswordCredential","https://developer.mozilla.org/docs/Web/API/PasswordCredential","51","no","no"])
