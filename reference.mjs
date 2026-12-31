@@ -417,3 +417,4 @@ reference.push(["Notification.tag","https://developer.mozilla.org/docs/Web/API/N
 reference.push(["Notification.timestamp","https://developer.mozilla.org/docs/Web/API/Notification/timestamp","50","no","no"])
 reference.push(["Notification.title","https://developer.mozilla.org/docs/Web/API/Notification/title","33","26","11"])
 reference.push(["NotificationEvent","https://developer.mozilla.org/docs/Web/API/NotificationEvent","42","44","16"])
+reference.push(["NotificationEvent.NotificationEvent","https://developer.mozilla.org/docs/Web/API/NotificationEvent/NotificationEvent","42","44","16"])
