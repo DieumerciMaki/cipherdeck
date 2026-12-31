@@ -187,3 +187,4 @@ reference.push(["FederatedCredential.FederatedCredential","https://developer.moz
 reference.push(["FederatedCredential.protocol","https://developer.mozilla.org/docs/Web/API/FederatedCredential/protocol","51","no","no"])
 reference.push(["FederatedCredential.provider","https://developer.mozilla.org/docs/Web/API/FederatedCredential/provider","51","no","no"])
 reference.push(["IdentityCredential","https://developer.mozilla.org/docs/Web/API/IdentityCredential","108","no","no"])
+reference.push(["IdentityCredential.configURL","https://developer.mozilla.org/docs/Web/API/IdentityCredential/configURL","136","no","no"])
