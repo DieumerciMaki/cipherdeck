@@ -234,3 +234,4 @@ reference.push(["Sanitizer","https://developer.mozilla.org/docs/Web/API/Sanitize
 reference.push(["Sanitizer.Sanitizer","https://developer.mozilla.org/docs/Web/API/Sanitizer/Sanitizer","146","148","no"])
 reference.push(["Sanitizer.allowAttribute","https://developer.mozilla.org/docs/Web/API/Sanitizer/allowAttribute","146","148","no"])
 reference.push(["Sanitizer.allowElement","https://developer.mozilla.org/docs/Web/API/Sanitizer/allowElement","146","148","no"])
+reference.push(["Sanitizer.allowProcessingInstruction","https://developer.mozilla.org/docs/Web/API/Sanitizer/allowProcessingInstruction","150","no","no"])
