@@ -194,3 +194,4 @@ reference.push(["IdentityCredential.token","https://developer.mozilla.org/docs/W
 reference.push(["IdentityCredentialError","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError","120","no","no"])
 reference.push(["IdentityCredentialError.IdentityCredentialError","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/IdentityCredentialError","120","no","no"])
 reference.push(["IdentityCredentialError.error","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/error","144","no","no"])
+reference.push(["IdentityCredentialError.url","https://developer.mozilla.org/docs/Web/API/IdentityCredentialError/url","120","no","no"])
