@@ -150,7 +150,7 @@ reference.push(["AuthenticatorAttestationResponse.getPublicKeyAlgorithm","https:
 reference.push(["AuthenticatorAttestationResponse.getTransports","https://developer.mozilla.org/docs/Web/API/AuthenticatorAttestationResponse/getTransports","74","119","16","74","119","16"])
 reference.push(["AuthenticatorResponse","https://developer.mozilla.org/docs/Web/API/AuthenticatorResponse","67","60","13","70","92","13"])
 reference.push(["AuthenticatorResponse.clientDataJSON","https://developer.mozilla.org/docs/Web/API/AuthenticatorResponse/clientDataJSON","67","60","13","70","92","13"])
-reference.push(["CookieChangeEvent","https://developer.mozilla.org/docs/Web/API/CookieChangeEvent","87","140","18.4"])
+reference.push(["CookieChangeEvent","https://developer.mozilla.org/docs/Web/API/CookieChangeEvent","87","140","18.4","87","140","18.4"])
 reference.push(["CookieChangeEvent.CookieChangeEvent","https://developer.mozilla.org/docs/Web/API/CookieChangeEvent/CookieChangeEvent","87","140","18.4"])
 reference.push(["CookieChangeEvent.changed","https://developer.mozilla.org/docs/Web/API/CookieChangeEvent/changed","87","140","18.4"])
 reference.push(["CookieChangeEvent.deleted","https://developer.mozilla.org/docs/Web/API/CookieChangeEvent/deleted","87","140","18.4"])
