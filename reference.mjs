@@ -477,3 +477,4 @@ reference.push(["Response","https://developer.mozilla.org/docs/Web/API/Response"
 reference.push(["Response.Response","https://developer.mozilla.org/docs/Web/API/Response/Response","40","39","10.1"])
 reference.push(["Response.arrayBuffer","https://developer.mozilla.org/docs/Web/API/Response/arrayBuffer","42","39","10.1"])
 reference.push(["Response.blob","https://developer.mozilla.org/docs/Web/API/Response/blob","42","39","10.1"])
+reference.push(["Response.body","https://developer.mozilla.org/docs/Web/API/Response/body","43","65","10.1"])
