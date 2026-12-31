@@ -80,3 +80,4 @@ reference.push(["Sec-CH-UA","https://developer.mozilla.org/docs/Web/HTTP/Referen
 reference.push(["Sec-CH-UA-Arch","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Arch","89","no","no"])
 reference.push(["Sec-CH-UA-Bitness","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Bitness","93","no","no"])
 reference.push(["Sec-CH-UA-Form-Factors","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Form-Factors","124","no","no"])
+reference.push(["Sec-CH-UA-Full-Version-List","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-UA-Full-Version-List","98","no","no"])
