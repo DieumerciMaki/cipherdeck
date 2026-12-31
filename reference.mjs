@@ -9,7 +9,7 @@ reference.push(["Access-Control-Allow-Headers","https://developer.mozilla.org/do
 reference.push(["Access-Control-Allow-Methods","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Access-Control-Allow-Methods","4","3.5","4","18","4","3.2"])
 reference.push(["Access-Control-Allow-Origin","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Access-Control-Allow-Origin","4","3.5","4","18","4","3.2"])
 reference.push(["Access-Control-Expose-Headers","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Access-Control-Expose-Headers","4","3.5","4","18","4","3.2"])
-reference.push(["Access-Control-Max-Age","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Access-Control-Max-Age","4","3.5","4"])
+reference.push(["Access-Control-Max-Age","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Access-Control-Max-Age","4","3.5","4","18","4","3.2"])
 reference.push(["Access-Control-Request-Headers","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Access-Control-Request-Headers","4","3.5","4"])
 reference.push(["Access-Control-Request-Method","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Access-Control-Request-Method","4","3.5","4"])
 reference.push(["Activate-Storage-Access","https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Activate-Storage-Access","133","147","no"])
